@@ -1,0 +1,21 @@
+{
+ "slug": "simple-three-fund-portfolio",
+ "title": "How to Build a Simple Three-Fund Portfolio",
+ "tag": "Investing Basics",
+ "description": "A three-fund portfolio uses just three low-cost index funds for broad diversification. See how it works, an example mix, and how to set up and rebalance it.",
+ "body": "<p>A three-fund portfolio is a simple, low-cost way to own thousands of investments with just three funds. It is popular because it is easy to understand, cheap to run and broadly diversified.</p>\n<div class=\"callout\"><strong>Short answer:</strong> hold one fund for U.S. stocks, one for international stocks and one for bonds, choose a mix that fits your timeline, and rebalance about once a year.</div>\n<h2>The three funds</h2>\n<table><tr><th>Fund</th><th>What it covers</th><th>Role</th></tr>\n<tr><td>Total U.S. stock market</td><td>Thousands of U.S. companies of all sizes</td><td>Growth</td></tr>\n<tr><td>Total international stock market</td><td>Companies outside the U.S.</td><td>Growth and diversification</td></tr>\n<tr><td>Total bond market</td><td>A broad mix of U.S. bonds</td><td>Stability and income</td></tr></table>\n<p>These can be index mutual funds or ETFs. Look for low expense ratios. See <a href=\"/index-funds-vs-etfs\">index funds vs ETFs</a>.</p>\n<h2>An example mix (for illustration only)</h2>\n<p>A hypothetical investor with a long time horizon might hold 60% U.S. stocks, 20% international stocks and 20% bonds. A more cautious investor might hold more bonds. This is not a recommendation, and the right mix depends on your goals, time horizon and comfort with risk. Read <a href=\"/stocks-vs-bonds-for-beginners\">stocks vs bonds</a> for help thinking about it.</p>\n<h2>How to set it up</h2>\n<ol><li>Open an account: a 401(k), IRA or taxable brokerage account.</li><li>Choose three low-cost funds that match the table above.</li><li>Pick your percentages and write them down.</li><li>Automate monthly contributions, split by your percentages. See <a href=\"/what-is-dollar-cost-averaging\">dollar-cost averaging</a>.</li><li>Rebalance once a year, or when an allocation drifts a few percentage points from the target.</li></ol>\n<h2>Is it right for you?</h2>\n<p>The three-fund approach suits people who want simplicity and control. If you would rather not manage the mix, a single target-date fund does the rebalancing for you, often at a slightly higher cost.</p>\n<h2>Bottom line</h2>\n<p>Three funds, low costs, regular contributions and patience can be a strong foundation. Keep it simple and avoid constant tinkering.</p>",
+ "seo_title": "",
+ "published": "2026-12-17",
+ "updated": "2026-12-17",
+ "sources": [
+  {
+   "title": "Investor.gov: Asset allocation and diversification",
+   "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation"
+  },
+  {
+   "title": "Investor.gov: Exchange-Traded Funds (ETFs)",
+   "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2"
+  }
+ ],
+ "qa": "legacy"
+}

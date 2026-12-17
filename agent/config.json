@@ -1,0 +1,21 @@
+{
+  "site_name": "InvestSmartEdge",
+  "site_url": "https://investsmartedge.com",
+  "author_name": "InvestSmartEdge Editorial Team",
+  "nav": [["/", "Home"], ["/guides", "Guides"], ["/calculators", "Calculators"], ["/about", "About"], ["/contact", "Contact"]],
+  "categories": ["Personal Finance", "Investing Basics"],
+  "qa": {
+    "min_words_fail": 900,
+    "min_words_warn": 1200,
+    "min_h2": 4,
+    "min_internal_links_fail": 2,
+    "min_internal_links_warn": 4,
+    "min_sources": 2,
+    "title_min": 25, "title_max": 68,
+    "desc_min": 90, "desc_max": 170,
+    "max_similarity": 0.30,
+    "max_new_articles_per_week": 3
+  },
+  "allowed_source_domains": ["investor.gov","sec.gov","irs.gov","consumerfinance.gov","fdic.gov","ncua.gov","treasurydirect.gov","bls.gov","ssa.gov","federalreserve.gov","ftc.gov","finra.org","dol.gov","usa.gov","annualcreditreport.com","stlouisfed.org","myfico.com","census.gov","bea.gov","hud.gov","studentaid.gov","medicare.gov","healthcare.gov"],
+  "banned_phrases": ["guaranteed return","guaranteed returns","guaranteed profit","risk-free investment","risk free investment","get rich quick","can't lose","cannot lose","100% safe","double your money","you should buy","buy this stock","sure thing","financial freedom","passive income while you sleep","no risk"]
+}

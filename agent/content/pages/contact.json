@@ -1,0 +1,10 @@
+{
+ "slug": "contact",
+ "title": "Contact",
+ "seo_title": "Contact | InvestSmartEdge",
+ "description": "Get in touch with the InvestSmartEdge team.",
+ "body": "<section><div class=\"wrap narrow\"><h1>Contact InvestSmartEdge</h1>\n<p>We welcome questions, corrections and partnership enquiries. Email us at <a href=\"mailto:contact@investsmartedge.com\">contact@investsmartedge.com</a>.</p>\n<h2>What to expect</h2>\n<ul>\n<li><strong>Corrections:</strong> if you spot an error in a guide, tell us which page and what is wrong. We review corrections quickly and update the page with a new &ldquo;Updated&rdquo; date.</li>\n<li><strong>Questions about a guide:</strong> we are happy to clarify what an article says, but we cannot provide personal financial, tax or legal advice.</li>\n<li><strong>Partnerships:</strong> we only work with products we would be comfortable explaining to a beginner. Read our <a href=\"/disclaimer\">affiliate disclosure</a> and <a href=\"/editorial-policy\">editorial policy</a> first.</li>\n</ul>\n<p>We aim to reply within a few business days. For how we handle your data, see our <a href=\"/privacy\">Privacy Policy</a>.</p></div></section>",
+ "nav": "/contact",
+ "kind": "page",
+ "priority": "0.5"
+}

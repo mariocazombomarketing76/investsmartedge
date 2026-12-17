@@ -1,0 +1,10 @@
+{
+ "slug": "about",
+ "title": "About",
+ "seo_title": "About | InvestSmartEdge",
+ "description": "Who is behind InvestSmartEdge and how we create our content.",
+ "body": "<section><div class=\"wrap narrow\"><h1>About InvestSmartEdge</h1>\n<p>InvestSmartEdge is an educational website that explains beginner investing and personal finance in plain English. Our guides and free calculators help readers understand budgeting, saving, debt, and the basics of investing before they put real money at work.</p>\n<h2>Who is behind the site</h2>\n<p>InvestSmartEdge is owned and operated by Mario, an entrepreneur and digital marketer. Mario built the site to make money topics easier to understand and sets the rules every article must follow.</p>\n<h2>How the content is made</h2>\n<p>Articles are produced with AI-assisted tools under those rules and must pass automated quality checks before publication. They cite official sources such as the IRS, the SEC's Investor.gov and the Consumer Financial Protection Bureau. Read the full details in our <a href=\"/editorial-policy\">editorial policy</a>.</p>\n<h2>Our standards</h2>\n<ul><li>We explain concepts. We do not promise returns or tell you what to buy.</li><li>We cite official sources and avoid numbers we cannot verify.</li><li>We update articles when rules or figures change and show the updated date.</li><li>We disclose advertising and affiliate relationships openly.</li></ul>\n<p>Questions or corrections? <a href=\"/contact\">Contact us</a>.</p></div></section>",
+ "nav": "/about",
+ "kind": "about",
+ "priority": "0.5"
+}
