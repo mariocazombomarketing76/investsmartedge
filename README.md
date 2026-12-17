@@ -1,8 +1,6 @@
-# investsmartedge-site
+# investsmartedge
 
-Site estatico (HTML/CSS). Deploy: Cloudflare Pages ligado a este repositorio.
+Site estatico (HTML/CSS), todos os ficheiros na raiz.
+Deploy: Cloudflare Pages ligado a este repositorio (Build command vazio, Output directory vazio ou /).
 
-- Build command: (vazio)
-- Output directory: /
-
-Para adicionar um artigo: duplica um ficheiro em /articles, edita o texto, e adiciona o link em index.html, articles/index.html e sitemap.xml.
+Novo artigo: duplica um artigo existente, edita o texto e adiciona o link em index.html, guides.html e sitemap.xml.
