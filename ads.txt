@@ -1,2 +1,0 @@
-# Depois da aprovacao do AdSense, substitui esta linha pela que a Google der:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

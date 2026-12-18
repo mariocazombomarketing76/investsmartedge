@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://investsmartedge.com/sitemap.xml
