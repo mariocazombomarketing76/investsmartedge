@@ -27,7 +27,7 @@ for f in glob.glob(os.path.join(ROOT, "agent/content/pages/*.json")):
 
 html_files = {os.path.basename(f)[:-5]: open(f, encoding="utf-8").read() for f in glob.glob(PUB + "/*.html")}
 valid_paths = {"/"} | {"/" + k for k in html_files if k not in ("index", "404")}
-for extra in ("/style.css", "/calc.js", "/favicon.svg", "/logo-512.png", "/og-image.png", "/robots.txt", "/sitemap.xml", "/ads.txt"):
+for extra in ("/style.css", "/calc.js", "/favicon.svg", "/logo-512.png", "/og-image.png", "/robots.txt", "/sitemap.xml", "/ads.txt", "/beginner-money-checklist.pdf"):
     valid_paths.add(extra)
 for f in glob.glob(PUB + "/img/*"):
     valid_paths.add("/img/" + os.path.basename(f))

@@ -169,7 +169,7 @@ def header(active):
 FOOT = f'''
 </main>
 <footer class="site-footer"><div class="wrap">
-<a href="/">Home</a><a href="/guides">Guides</a><a href="/calculators">Calculators</a><a href="/about">About</a><a href="/editorial-policy">Editorial Policy</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer &amp; Affiliate Disclosure</a>
+<a href="/">Home</a><a href="/guides">Guides</a><a href="/calculators">Calculators</a><a href="/free-checklist">Free Checklist</a><a href="/about">About</a><a href="/editorial-policy">Editorial Policy</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer &amp; Affiliate Disclosure</a>
 <p>&copy; 2026 {NAME}. Educational content only. We are not financial advisors. Investing involves risk, including the possible loss of money.</p>
 </div></footer>
 </body>
@@ -291,6 +291,7 @@ home = f'''<div class="hero"><div class="wrap"><h1>Beginner investing and person
 <section><div class="wrap"><h2>Start here</h2><div class="grid">{"".join(card(ARTBY[s]) for s in feat)}</div></div></section>
 <section class="soft"><div class="wrap"><h2>Latest guides</h2><div class="grid">{"".join(card(a) for a in latest)}</div><p style="margin-top:24px"><a href="/guides">See all guides &rarr;</a></p></div></section>
 <section><div class="wrap"><h2>Free money calculators</h2><p>Plan your savings, pay off debt faster, estimate retirement savings and split your paycheck. <a href="/calculators">Try the calculators &rarr;</a></p></div></section>
+<section class="soft"><div class="wrap narrow"><h2>Free beginner money checklist</h2><p>Ten simple steps to work through before and while you start investing. <a href="/free-checklist">Get the free checklist (PDF) &rarr;</a></p></div></section>
 <section class="soft"><div class="wrap narrow"><h2>Our approach</h2><p>We focus on budgeting, saving, debt payoff, low-cost diversified investing and long-term habits. No hype and no "get rich quick" promises. Everything here is educational. Read how we create and check our content in our <a href="/editorial-policy">editorial policy</a>.</p></div></section>'''
 hld = [{"@context": "https://schema.org", "@graph": [
     {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": NAME, "description": "Beginner investing and personal finance guides", "inLanguage": "en-US", "publisher": {"@id": SITE + "/#org"}},
@@ -300,6 +301,7 @@ write("/", head(NAME + " | Beginner Investing & Personal Finance", "Plain-Englis
 # ---------------------------------------------------------------- assets
 for f in ["style.css", "favicon.svg", "logo-512.png", "og-image.png", "ads.txt", "calc.js"]:
     shutil.copy(os.path.join(AG, "assets", f), os.path.join(PUB, f))
+shutil.copy(os.path.join(AG, "assets", "beginner-money-checklist.pdf"), os.path.join(PUB, "beginner-money-checklist.pdf"))
 open(os.path.join(PUB, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 open(os.path.join(PUB, "_headers"), "w").write("/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/style.css\n  Cache-Control: public, max-age=86400\n/calc.js\n  Cache-Control: public, max-age=86400\n/img/*\n  Cache-Control: public, max-age=604800\n/*.png\n  Cache-Control: public, max-age=604800\n/*.svg\n  Cache-Control: public, max-age=604800\n")
 open(os.path.join(PUB, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{lm}</lastmod><priority>{pr}</priority></url>\n" for p, pr, lm in sorted(SITEMAP, key=lambda x: -float(x[1]))) + "</urlset>\n")
