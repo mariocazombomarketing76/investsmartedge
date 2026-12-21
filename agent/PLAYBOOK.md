@@ -25,15 +25,27 @@ If the file `agent/PAUSE` exists, do nothing except write a one-line report and 
 - Truthfulness: About and Editorial Policy state that content is AI-assisted with automated QA and no per-article human review. Do not change that wording to claim otherwise.
 - Never touch DNS, Cloudflare settings, or other sites from a content run.
 
-## Article spec (JSON in agent/content/articles/<slug>.json)
-Fields: slug, title, tag ("Personal Finance" or "Investing Basics"), description (90-170 chars), body (HTML), published, updated (YYYY-MM-DD), sources [{title,url}], optional seo_title.
-Body: no H1 (the template adds it). Start with a 2-3 sentence answer. 5-8 `<h2>` sections (`<h3>` allowed), 1,200-1,800 words, a short worked example with simple math you have verified by running it, a "Common mistakes" section, a short FAQ-style closing section, and a one-line "next step". Add 4+ internal links (`/slug` paths to existing articles/calculators) and relevant calculator links (/compound-interest-calculator, /savings-goal-calculator, /debt-payoff-calculator, /retirement-calculator, /budget-calculator). Remove `"qa":"legacy"` once an article passes without warnings.
-Also add 1-2 inbound links to each new article from existing related articles.
+## Article spec (JSON in agent/content/articles/<slug>.json) - STANDARD v2 (approved by owner 2026-12-21)
+Fields: slug, title, tag ("Personal Finance" or "Investing Basics"), description (90-170 chars), **keyword** (main target keyword, lowercase), body (HTML), **faq** [{q,a}], published, updated (YYYY-MM-DD), **created** (YYYY-MM-DD, ONLY on brand-new articles; counts toward the weekly cap; never set it on upgrades), sources [{title,url}], optional seo_title, optional `"pillar": true`.
+
+Length: normal article 2,000-3,000 words (qa fails < 1,500, warns < 2,000). Pillar guide (broad topic, links to 8+ satellite articles) 4,000-6,000 words. NEVER pad: every section must add something the top-ranking pages lack. Length is the result of answering the search intent better than the top 5 results, not a goal.
+
+Before writing: research the keyword. Search the web for the keyword, read what the top results cover, note the "People also ask" questions and related searches, and write something more complete, more accurate and better organised. Pick long-tail, low-competition variations of the keyword where possible.
+
+Body: no H1 (template adds it). Start with a 2-3 sentence direct answer containing the keyword. 5-9 `<h2>` sections (keyword or close variation in at least one; `<h3>` allowed), a verified worked example, "Common mistakes", a one-line next step. Do NOT write the FAQ in the body: put 4-6 real questions (from People also ask) in the `faq` field, each answer 40-90 words; build.py renders it as the last section with FAQPage JSON-LD.
+Figures: 3-6 per article. Put markers `{{fig:1}}`, `{{fig:2}}`... in the body and create `agent/content/figures/<slug>.json` (list of specs, see agent/figures.py: line/bar/stacked, title, x, series, yfmt, alt, caption). All numbers must be computed by code you ran (print them) or taken from an official source. `alt` is a descriptive sentence (>= 20 chars) saying what the chart shows. Captions are required. Charts say "illustration, not a forecast" automatically.
+Links: >= 8 internal links (`/slug` to articles/calculators; warn < 8, fail < 6) and 2-4 external links in the text to official reference sources (IRS, CFPB, SEC/Investor.gov, FDIC...). External links only to allowlisted domains, never to competitors.
+Byline: leave as is (InvestSmartEdge Editorial Team). NEVER invent a person, bio or credentials.
+Each new/upgraded article also gets an inbound link from 1-2 related existing articles.
+Remove `"qa":"legacy"` once the article meets the v2 spec with 0 FAIL.
+
+Automatic extras (build.py): hero image, Pinterest pin 1000x1500 at /pins/<slug>.jpg, RSS feed /feed.xml (with pin image, for Pinterest auto-publish), TOC, related articles, newsletter form.
+Per article also write `agent/social/<slug>.md` with: 3 Pinterest pin titles + descriptions (keyword-rich, <100 / <500 chars) and 1 draft Quora answer (80% genuinely helpful, 1 natural mention of the article, disclose that we run the site). The owner posts Quora answers manually; never automate Quora.
 
 ## Run types
 - CONTENT (Mon and Thu): take the next unused topic in `agent/backlog.json` (mark it `done` with the slug), research with the official sources, write one new article, build, QA, push, verify.
-- UPGRADE (daily until no `legacy` articles remain, then weekly): pick the 3 thinnest articles with `"qa":"legacy"`; rewrite and expand each to meet the spec while keeping the slug and URL. Set `updated` to today. Build, QA, push, verify.
-- AUDIT (first of each month): run qa.py with `--strict`; fix issues; re-check yearly-changing figures (IRS limits, FDIC limits, etc.) against official pages and update `updated`; check Cloudflare Pages deployment and domain status; add 3 new topic ideas to the backlog (only evergreen beginner topics). Never exceed `max_new_articles_per_week`.
+- UPGRADE (daily until no `legacy` articles remain, then weekly): pick 2 legacy articles (start with the ones with most search potential: how-to-start-investing-with-100-dollars, emergency-fund-before-investing, index-funds-vs-etfs, roth-vs-traditional-ira, compound-interest-explained, high-yield-savings-accounts, budgeting-50-30-20-rule); rewrite each fully to STANDARD v2 (research first; not a light expansion). Do not set `created` while keeping the slug and URL. Set `updated` to today. Build, QA, push, verify.
+- AUDIT (first of each month): run qa.py with `--strict`; fix issues; re-check yearly-changing figures (IRS limits, FDIC limits, etc.) against official pages and update `updated`; check Cloudflare Pages deployment and domain status; add 3 new topic ideas to the backlog (only evergreen beginner topics). Never exceed `max_new_articles_per_week` (only articles with a `created` date count).
 
 ## Do not
 Publish thin or duplicate content, use stock claims you cannot verify, or push if QA fails. If blocked, stop and write the problem in the report.

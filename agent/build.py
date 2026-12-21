@@ -4,7 +4,8 @@
 Reads agent/content/{articles,pages}/*.json and agent/assets/*, writes the site to public/.
 Run:  python3 agent/build.py
 """
-import os, re, json, math, shutil, glob, hashlib, html as H, datetime
+import os, re, sys, json, math, shutil, glob, hashlib, html as H, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AG = os.path.join(ROOT, "agent")
@@ -137,6 +138,7 @@ def head(title, desc, path, otype="website", ld=None, noindex=False, image=None)
 <link rel="canonical" href="{canon}">
 <meta name="theme-color" content="#0b6b4f">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">
 <meta property="og:site_name" content="{NAME}">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="{otype}">
@@ -214,15 +216,82 @@ def crumb_ld(items):
         {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(items)]}
 
 
+def expand_figures(a, body):
+    """Replace {{fig:N}} markers using agent/content/figures/<slug>.json; render PNGs (cached)."""
+    sp = os.path.join(AG, "content", "figures", a["slug"] + ".json")
+    if not os.path.exists(sp):
+        return body
+    specs = json.load(open(sp, encoding="utf-8"))
+    import figures
+    cache_f = os.path.join(AG, "imgcache.json")
+    cache = json.load(open(cache_f)) if os.path.exists(cache_f) else {}
+    os.makedirs(os.path.join(PUB, "img"), exist_ok=True)
+
+    def rep(m):
+        n = int(m.group(1)); sp_ = specs[n - 1]
+        name = f'{a["slug"]}-fig{n}.png'; out = os.path.join(PUB, "img", name)
+        key = hashlib.md5(json.dumps(sp_, sort_keys=True).encode()).hexdigest()
+        if cache.get(name) != key or not os.path.exists(out):
+            figures.render(sp_, out); cache[name] = key
+        cap = f'<figcaption>{H.escape(sp_["caption"])}</figcaption>' if sp_.get("caption") else ""
+        return (f'<figure class="fig"><img src="/img/{name}" width="1100" height="600" alt="{H.escape(sp_["alt"], quote=True)}" '
+                f'loading="lazy" decoding="async">{cap}</figure>')
+    body = re.sub(r"\{\{fig:(\d+)\}\}", rep, body)
+    json.dump(cache, open(cache_f, "w"), indent=1)
+    return body
+
+
+def faq_html(a):
+    items = a.get("faq") or []
+    if not items:
+        return ""
+    return ('<section class="faq"><h2>Frequently asked questions</h2>' + "".join(
+        f'<h3>{H.escape(i["q"])}</h3><p>{ext_rel(i["a"])}</p>' for i in items) + "</section>")
+
+
+def make_pin(a):
+    from PIL import Image, ImageDraw
+    os.makedirs(os.path.join(PUB, "pins"), exist_ok=True)
+    out = os.path.join(PUB, "pins", a["slug"] + ".jpg")
+    key = "pin:" + hashlib.md5((a["title"] + a["tag"]).encode()).hexdigest()
+    cache_f = os.path.join(AG, "imgcache.json")
+    cache = json.load(open(cache_f)) if os.path.exists(cache_f) else {}
+    if cache.get("pin-" + a["slug"]) == key and os.path.exists(out):
+        return
+    c1, c2 = PALETTE.get(a["tag"], PALETTE["Investing Basics"])
+    W, Hh = 1000, 1500
+    im = Image.new("RGB", (W, Hh), c1); d = ImageDraw.Draw(im)
+    for y in range(Hh):
+        t = y / Hh; d.line([(0, y), (W, y)], fill=tuple(int(c1[i] + (c2[i] - c1[i]) * t) for i in range(3)))
+    d.rounded_rectangle([60, 60, W - 60, Hh - 60], radius=36, outline=(255, 255, 255), width=4)
+    d.text((110, 130), a["tag"].upper(), font=font(40), fill=(253, 230, 138))
+    tf = font(92); lines = wrap_text(d, a["title"], tf, 780)
+    while len(lines) > 7:
+        tf = font(max(48, tf.size - 6)); lines = wrap_text(d, a["title"], tf, 780)
+    y = 250
+    for ln in lines:
+        d.text((110, y), ln, font=tf, fill="white"); y += int(tf.size * 1.25)
+    d.line([(110, Hh - 330), (420, Hh - 330)], fill=(245, 158, 11), width=10)
+    d.text((110, Hh - 280), "Read the full guide", font=font(48), fill=(209, 250, 229))
+    d.text((110, Hh - 200), "investsmartedge.com", font=font(44), fill=(255, 255, 255))
+    im.save(out, "JPEG", quality=84, optimize=True, progressive=True)
+    cache["pin-" + a["slug"]] = key
+    json.dump(cache, open(cache_f, "w"), indent=1)
+
+
 def build_article(a):
     make_images(a)
-    inner = ext_rel(a["body"])
+    make_pin(a)
+    inner = ext_rel(expand_figures(a, a["body"]))
     heads = []
 
     def addid(m):
         t = txt(m.group(1)); i = slugify(t); heads.append((i, t))
         return f'<h2 id="{i}">{m.group(1)}</h2>'
     inner = re.sub(r"<h2>(.*?)</h2>", addid, inner, flags=re.S)
+    if a.get("faq"):
+        heads.append(("faq", "Frequently asked questions"))
+        inner += faq_html(a).replace("<h2>Frequently", '<h2 id="faq">Frequently', 1)
     toc = ""
     if len(heads) >= 3:
         toc = '<nav class="toc" aria-label="Table of contents"><strong>In this article</strong><ol>' + "".join(f'<li><a href="#{i}">{H.escape(t)}</a></li>' for i, t in heads) + "</ol></nav>"
@@ -264,6 +333,9 @@ def build_article(a):
            "publisher": {"@type": "Organization", "name": NAME, "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "/logo-512.png"}},
            "mainEntityOfPage": SITE + path},
           crumb_ld([("Home", "/"), ("Guides", "/guides"), (a["title"], path)])]
+    if a.get("faq"):
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": i["q"], "acceptedAnswer": {"@type": "Answer", "text": txt(i["a"])}} for i in a["faq"]]})
     write(path, head(seo_title(a), a["description"], path, "article", ld, image=img) + header("/guides") + body + FOOT, prio="0.8", lastmod=a["updated"])
 
 
@@ -313,6 +385,21 @@ write("/", head(NAME + " | Beginner Investing & Personal Finance", "Plain-Englis
 for f in ["style.css", "favicon.svg", "logo-512.png", "og-image.png", "ads.txt", "calc.js"]:
     shutil.copy(os.path.join(AG, "assets", f), os.path.join(PUB, f))
 shutil.copy(os.path.join(AG, "assets", "beginner-money-checklist.pdf"), os.path.join(PUB, "beginner-money-checklist.pdf"))
+def rss():
+    items = ""
+    for a in ARTS[:30]:
+        pin = f'{SITE}/pins/{a["slug"]}.jpg'
+        size = os.path.getsize(os.path.join(PUB, "pins", a["slug"] + ".jpg"))
+        pub = datetime.date.fromisoformat(a["published"]).strftime("%a, %d %b %Y 08:00:00 +0000")
+        items += (f'<item><title>{H.escape(a["title"])}</title><link>{SITE}/{a["slug"]}</link><guid isPermaLink="true">{SITE}/{a["slug"]}</guid>'
+                  f'<pubDate>{pub}</pubDate><description>{H.escape(a["description"])}</description>'
+                  f'<enclosure url="{pin}" length="{size}" type="image/jpeg"/><media:content url="{pin}" medium="image" type="image/jpeg" width="1000" height="1500"/></item>\n')
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+            f'<title>{NAME}</title><link>{SITE}/</link><description>Beginner investing and personal finance guides</description><language>en-us</language>'
+            f'<atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n{items}</channel></rss>\n')
+
+
+open(os.path.join(PUB, "feed.xml"), "w", encoding="utf-8").write(rss())
 open(os.path.join(PUB, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 open(os.path.join(PUB, "_headers"), "w").write("/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/style.css\n  Cache-Control: public, max-age=86400\n/calc.js\n  Cache-Control: public, max-age=86400\n/img/*\n  Cache-Control: public, max-age=604800\n/*.png\n  Cache-Control: public, max-age=604800\n/*.svg\n  Cache-Control: public, max-age=604800\n")
 open(os.path.join(PUB, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{lm}</lastmod><priority>{pr}</priority></url>\n" for p, pr, lm in sorted(SITEMAP, key=lambda x: -float(x[1]))) + "</urlset>\n")

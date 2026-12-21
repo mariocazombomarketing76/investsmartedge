@@ -27,7 +27,7 @@ for f in glob.glob(os.path.join(ROOT, "agent/content/pages/*.json")):
 
 html_files = {os.path.basename(f)[:-5]: open(f, encoding="utf-8").read() for f in glob.glob(PUB + "/*.html")}
 valid_paths = {"/"} | {"/" + k for k in html_files if k not in ("index", "404")}
-for extra in ("/style.css", "/calc.js", "/favicon.svg", "/logo-512.png", "/og-image.png", "/robots.txt", "/sitemap.xml", "/ads.txt", "/beginner-money-checklist.pdf"):
+for extra in ("/style.css", "/calc.js", "/favicon.svg", "/logo-512.png", "/og-image.png", "/robots.txt", "/sitemap.xml", "/ads.txt", "/beginner-money-checklist.pdf", "/feed.xml"):
     valid_paths.add(extra)
 for f in glob.glob(PUB + "/img/*"):
     valid_paths.add("/img/" + os.path.basename(f))
@@ -57,17 +57,48 @@ for s, h in html_files.items():
 
 today = datetime.date.today()
 week_ago = today - datetime.timedelta(days=7)
-new_this_week = [s for s, a in arts.items() if datetime.date.fromisoformat(a["published"]) > week_ago and not a.get("qa") == "legacy"]
+new_this_week = [s for s, a in arts.items() if a.get("created") and datetime.date.fromisoformat(a["created"]) > week_ago]
 if len(new_this_week) > Q["max_new_articles_per_week"]:
     F("site", f"{len(new_this_week)} new articles in 7 days (max {Q['max_new_articles_per_week']})")
 
 for slug, a in sorted(arts.items()):
     s = slug; legacy = a.get("qa") == "legacy" and not STRICT
-    body = a["body"]; words = len(txt(body).split())
+    body = a["body"]; faq = a.get("faq") or []
+    full = body + " ".join(i["q"] + " " + i["a"] for i in faq)
+    words = len(txt(full).split())
     sev = W if legacy else F
-    # words
-    if words < Q["min_words_fail"]: sev(s, f"{words} words (< {Q['min_words_fail']})")
-    elif words < Q["min_words_warn"]: W(s, f"{words} words (< {Q['min_words_warn']} target)")
+    pillar = bool(a.get("pillar"))
+    wf = Q["pillar_min_words_fail"] if pillar else Q["min_words_fail"]
+    ww = Q["pillar_min_words_warn"] if pillar else Q["min_words_warn"]
+    if words < wf: sev(s, f"{words} words (< {wf}{' pillar' if pillar else ''})")
+    elif words < ww: W(s, f"{words} words (< {ww} target)")
+    # new standard: keyword, figures, FAQ, external links
+    kw = (a.get("keyword") or "").lower().strip()
+    if not kw: sev(s, "missing 'keyword' field")
+    else:
+        if kw not in a["title"].lower(): sev(s, f"keyword '{kw}' not in title")
+        if kw not in a["description"].lower(): sev(s, f"keyword '{kw}' not in description")
+        first = " ".join(txt(body).split()[:150]).lower()
+        if kw not in first: sev(s, f"keyword '{kw}' not in first 150 words")
+        h2t = " ".join(txt(x) for x in re.findall(r"<h2[^>]*>(.*?)</h2>", body, flags=re.S)).lower()
+        if kw not in h2t: W(s, f"keyword '{kw}' not in any H2")
+    figs = re.findall(r"\{\{fig:(\d+)\}\}", body)
+    if len(figs) < Q["min_figures"]: sev(s, f"{len(figs)} figures (< {Q['min_figures']})")
+    fp = os.path.join(ROOT, "agent/content/figures", s + ".json")
+    if figs:
+        if not os.path.exists(fp): F(s, "figure markers without figures spec")
+        else:
+            specs = json.load(open(fp, encoding="utf-8"))
+            for n in figs:
+                if int(n) > len(specs): F(s, f"fig {n} missing in spec"); continue
+                sp = specs[int(n) - 1]
+                if len(sp.get("alt", "")) < 20: F(s, f"fig {n} alt text too short")
+                if not sp.get("caption"): W(s, f"fig {n} has no caption")
+    if len(faq) < Q["min_faq"]: sev(s, f"{len(faq)} FAQ items (< {Q['min_faq']})")
+    for i in faq:
+        if len(txt(i["a"]).split()) < 25: W(s, "short FAQ answer: " + i["q"][:40])
+    ext = {l for l in re.findall(r'href="(https?://[^"]+)"', body + " ".join(i["a"] for i in faq)) if "investsmartedge.com" not in l}
+    if len(ext) < Q["min_external_links"]: sev(s, f"{len(ext)} external links in text (< {Q['min_external_links']})")
     # headings
     h2 = re.findall(r"<h2[ >]", body)
     if len(h2) < Q["min_h2"]: sev(s, f"{len(h2)} H2 (< {Q['min_h2']})")
@@ -76,7 +107,7 @@ for slug, a in sorted(arts.items()):
     for i in range(1, len(levels)):
         if levels[i] - levels[i - 1] > 1: F(s, "heading level skipped"); break
     # links
-    internal = set(re.findall(r'href="(/[^"#?]*)"', body))
+    internal = set(re.findall(r'href="(/[^"#?]*)"', body + " ".join(i["a"] for i in faq)))
     internal = {l for l in internal if l != "/"}
     bad = [l for l in internal if l not in valid_paths]
     if bad: F(s, f"broken internal links {bad}")
