@@ -187,6 +187,36 @@ def write(path, html, fname=None, index=True, prio="0.6", lastmod=None):
         SITEMAP.append((path, prio, lastmod or max([a["updated"] for a in ARTS] + ["2026-01-01"])))
 
 
+
+FORM_ACTION = "https://8c2431f6.sibforms.com/serve/MUIFAL1MYb4H-bI274HVNBRaut6jUJvfGKe-tI3aF5S8DDRUnHNVle9O4pgGbs-e4elNrslLwsO699VeNX9Or-suuBUugEa2RDB6Wu2bwf9By6JHA9ztsrlwiUo1Zqmr23pXbWMaAwU71wOlsExMBrMkB6uYo0iBVKKKXRn1XzVHmJwNq9N7CVZ2OtS7OSPk67poL2wIXBpDo4kQyw=="
+
+
+def newsletter_form(title="Get the free Beginner Money Checklist", text="Join the InvestSmartEdge newsletter. We will email you the 10-step checklist and send practical, beginner-friendly money guides. No spam, unsubscribe anytime."):
+    """Brevo subscription form. Use at most ONCE per page (the Brevo script relies on fixed element ids)."""
+    return f"""<section class="nl" aria-labelledby="nl-title"><div class="wrap narrow">
+<style>:where(.sib-form-message-panel){{display:none}}:where(.sib-form-message-panel .sib-notification__icon){{width:20px;height:20px}}</style>
+<link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
+<div class="sib-form nl-box"><div id="sib-form-container" class="sib-form-container">
+<div id="error-message" role="alert" aria-atomic="true" class="sib-form-message-panel" style="font-family:Helvetica,sans-serif;font-size:16px;text-align:left;color:#661d1d;background-color:#ffeded;border-color:#ff4949;border-radius:3px;max-width:540px;"><div class="sib-form-message-panel__text sib-form-message-panel__text--center"><span class="sib-form-message-panel__inner-text">Your subscription could not be saved. Please try again.</span></div></div>
+<div id="success-message" role="status" aria-atomic="true" class="sib-form-message-panel" style="font-family:Helvetica,sans-serif;font-size:16px;text-align:left;color:#085229;background-color:#e7faf0;border-color:#13ce66;border-radius:3px;max-width:540px;"><div class="sib-form-message-panel__text sib-form-message-panel__text--center"><span class="sib-form-message-panel__inner-text">Almost done! Check your inbox and click the confirmation link to get your free Beginner Money Checklist. If you do not see the email, check your spam folder.</span></div></div>
+<div id="sib-container" class="sib-container--large sib-container--vertical" style="max-width:540px;text-align:center;background-color:rgba(255,255,255,1);border-width:1px;border-style:solid;border-color:#C0CCD9;border-radius:8px;direction:ltr">
+<form id="sib-form" method="POST" action="{FORM_ACTION}" data-type="subscription">
+<div style="padding:8px 0"><div class="sib-form-block" style="font-family:Helvetica,sans-serif;font-size:24px;font-weight:700;text-align:left;color:#0f172a;background-color:transparent"><h2 id="nl-title" style="margin:0;font-size:24px">{title}</h2></div></div>
+<div style="padding:8px 0"><div class="sib-form-block" style="font-family:Helvetica,sans-serif;font-size:16px;text-align:left;color:#3C4858;background-color:transparent"><div class="sib-text-form-block"><p>{text}</p></div></div></div>
+<div style="padding:8px 0"><div class="sib-input sib-form-block"><div class="form__entry entry_block"><div class="form__label-row">
+<label class="entry__label" style="font-weight:700;text-align:left;font-family:Helvetica,sans-serif;font-size:16px;color:#3c4858" for="EMAIL" data-required="*">Your email address</label>
+<div class="entry__field"><input aria-describedby="sib-field-help" class="input" type="text" inputmode="email" id="EMAIL" name="EMAIL" autocomplete="email" value="" placeholder="you@example.com" data-required="true" required></div></div>
+<div id="sib-field-error" class="entry__error entry__error--primary" style="font-family:Helvetica,sans-serif;font-size:16px;text-align:left;color:#661d1d;background-color:#ffeded;border-color:#ff4949;border-radius:3px"></div>
+<div id="sib-field-help" class="entry__specification" style="font-family:Helvetica,sans-serif;font-size:12px;text-align:left;color:#64748b">We will send a confirmation link. By subscribing you agree to receive emails from InvestSmartEdge. See our <a href="/privacy">Privacy Policy</a>.</div></div></div></div>
+<div style="padding:8px 0"><div class="sib-form-block" style="text-align:left"><button class="sib-form-block__button sib-form-block__button-with-loader" style="font-family:Helvetica,sans-serif;font-size:16px;font-weight:700;text-align:left;color:#FFFFFF;background-color:#0b6b4f;border-width:0px;border-radius:6px" form="sib-form" type="submit">Send me the checklist</button></div></div>
+<input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="locale" value="en">
+</form></div></div></div>
+<script>window.REQUIRED_CODE_ERROR_MESSAGE='Please choose a country code';window.LOCALE='en';window.EMAIL_INVALID_MESSAGE=window.SMS_INVALID_MESSAGE="The information provided is invalid. Please review the field format and try again.";window.REQUIRED_ERROR_MESSAGE="This field cannot be left blank.";window.GENERIC_INVALID_MESSAGE="The information provided is invalid. Please review the field format and try again.";window.INVALID_NUMBER="The information provided is invalid. Please review the field format and try again.";window.INVALID_DATE="Please enter a valid date";window.REQUIRED_MULTISELECT_MESSAGE='Please select at least 1 option';window.translation={{common:{{selectedList:'{{quantity}} list selected',selectedLists:'{{quantity}} lists selected',selectedOption:'{{quantity}} selected',selectedOptions:'{{quantity}} selected'}}}};var AUTOHIDE=Boolean(0);</script>
+<script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
+</div></section>"""
+
+
 def seo_title(a):
     if a.get("seo_title"):
         return a["seo_title"]
@@ -245,6 +275,7 @@ def build_article(a):
 {srcs}
 {DISC}
 </article>
+{newsletter_form()}
 {related}
 </div>'''
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"][:110], "description": a["description"],
@@ -262,7 +293,7 @@ for a in ARTS:
 # pages
 for p in PAGES:
     path = "/" + p["slug"]
-    body = ext_rel(p["body"])
+    body = ext_rel(p["body"]).replace("{{NEWSLETTER_FORM}}", newsletter_form() if "{{NEWSLETTER_FORM}}" in p["body"] else "")
     if p.get("kind") == "tool":
         body += '\n<script src="/calc.js" defer></script>'
     ld = [crumb_ld([("Home", "/"), (p["title"], path)])]
@@ -291,7 +322,7 @@ home = f'''<div class="hero"><div class="wrap"><h1>Beginner investing and person
 <section><div class="wrap"><h2>Start here</h2><div class="grid">{"".join(card(ARTBY[s]) for s in feat)}</div></div></section>
 <section class="soft"><div class="wrap"><h2>Latest guides</h2><div class="grid">{"".join(card(a) for a in latest)}</div><p style="margin-top:24px"><a href="/guides">See all guides &rarr;</a></p></div></section>
 <section><div class="wrap"><h2>Free money calculators</h2><p>Plan your savings, pay off debt faster, estimate retirement savings and split your paycheck. <a href="/calculators">Try the calculators &rarr;</a></p></div></section>
-<section class="soft"><div class="wrap narrow"><h2>Free beginner money checklist</h2><p>Ten simple steps to work through before and while you start investing. <a href="/free-checklist">Get the free checklist (PDF) &rarr;</a></p></div></section>
+{newsletter_form()}
 <section class="soft"><div class="wrap narrow"><h2>Our approach</h2><p>We focus on budgeting, saving, debt payoff, low-cost diversified investing and long-term habits. No hype and no "get rich quick" promises. Everything here is educational. Read how we create and check our content in our <a href="/editorial-policy">editorial policy</a>.</p></div></section>'''
 hld = [{"@context": "https://schema.org", "@graph": [
     {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": NAME, "description": "Beginner investing and personal finance guides", "inLanguage": "en-US", "publisher": {"@id": SITE + "/#org"}},

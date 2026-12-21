@@ -68,3 +68,8 @@ img{max-width:100%;height:auto}
 .sources ul{padding-left:20px}
 form.calc{background:var(--soft);padding:8px 22px 22px;border-radius:12px;margin:20px 0}
 .calc-out{margin-top:16px}
+.nl{padding:32px 0;background:var(--soft)}
+.nl .sib-form{background:transparent!important;padding:0!important}
+.nl-box #sib-container{margin:0 auto}
+.nl .input{width:100%}
+.nl h2{margin-top:0}

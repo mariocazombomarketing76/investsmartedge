@@ -148,6 +148,12 @@ for slug, p in pages.items():
         if l not in valid_paths: F(slug, f"broken link {l}")
     if p.get("kind") == "tool" and "/calc.js" not in h: F(slug, "calculator without calc.js")
 
+# newsletter form: at most one per page (Brevo script uses fixed ids)
+for k,h in html_files.items():
+    n=h.count('id="sib-form"')
+    if n>1: F(k, f"{n} newsletter forms on one page")
+    if n==1 and "sibforms.com/serve/" not in h: F(k, "newsletter form without action URL")
+
 # sitemap vs pages
 sm = open(os.path.join(PUB, "sitemap.xml")).read()
 for k in html_files:

@@ -37,3 +37,6 @@ Also add 1-2 inbound links to each new article from existing related articles.
 
 ## Do not
 Publish thin or duplicate content, use stock claims you cannot verify, or push if QA fails. If blocked, stop and write the problem in the report.
+
+## Newsletter form
+`build.py` adds the Brevo subscription form (function `newsletter_form`) to the home page, every article and /free-checklist automatically. Never paste form HTML into article bodies. Use at most one form per page (qa.py enforces it). Do not change the form action URL.
