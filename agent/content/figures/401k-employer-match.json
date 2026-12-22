@@ -1,0 +1,273 @@
+[
+ {
+  "type": "bar",
+  "title": "Match you earn at each contribution rate ($60,000 salary)",
+  "x": [
+   "0%",
+   "2%",
+   "3%",
+   "4%",
+   "6%",
+   "8%",
+   "10%"
+  ],
+  "series": [
+   {
+    "name": "Your contribution",
+    "values": [
+     0,
+     1200,
+     1800,
+     2400,
+     3600,
+     4800,
+     6000
+    ]
+   },
+   {
+    "name": "Employer match",
+    "values": [
+     0,
+     600,
+     900,
+     1200,
+     1800,
+     1800,
+     1800
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Share of salary you contribute",
+  "note": "Hypothetical match: 50% of contributions up to 6% of pay.",
+  "alt": "Bar chart showing that the employer match rises with your contribution until 6% of pay, then stays flat at $1,800 a year.",
+  "caption": "Under a 50%-up-to-6% formula on a $60,000 salary, the match stops growing once you contribute 6% ($3,600); contributing more adds nothing to the match."
+ },
+ {
+  "type": "line",
+  "title": "Account balance after 30 years of saving (5% a year, illustrative)",
+  "x": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "series": [
+   {
+    "name": "6% saved + match",
+    "values": [
+     0,
+     5525,
+     11334,
+     17439,
+     23857,
+     30603,
+     37694,
+     45148,
+     52983,
+     61219,
+     69877,
+     78978,
+     88544,
+     98599,
+     109169,
+     120280,
+     131959,
+     144236,
+     157141,
+     170706,
+     184965,
+     199954,
+     215709,
+     232271,
+     249680,
+     267979,
+     287215,
+     307435,
+     328690,
+     351031,
+     374516
+    ]
+   },
+   {
+    "name": "3% saved + match",
+    "values": [
+     0,
+     4605,
+     9445,
+     14533,
+     19881,
+     25502,
+     31412,
+     37623,
+     44153,
+     51016,
+     58231,
+     65815,
+     73786,
+     82166,
+     90974,
+     100233,
+     109966,
+     120197,
+     130951,
+     142255,
+     154138,
+     166628,
+     179758,
+     193559,
+     208066,
+     223316,
+     239346,
+     256196,
+     273908,
+     292526,
+     312097
+    ]
+   },
+   {
+    "name": "6% saved, no match",
+    "values": [
+     0,
+     3684,
+     7556,
+     11626,
+     15904,
+     20402,
+     25129,
+     30099,
+     35322,
+     40813,
+     46585,
+     52652,
+     59029,
+     65733,
+     72779,
+     80187,
+     87973,
+     96157,
+     104761,
+     113804,
+     123310,
+     133303,
+     143806,
+     154847,
+     166453,
+     178653,
+     191477,
+     204957,
+     219126,
+     234021,
+     249678
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Years",
+  "note": "Assumes a constant 5% annual return, paid monthly.",
+  "alt": "Line chart comparing three 30-year savings paths; saving 6% with a match ends highest at about $374,500 versus about $249,700 with no match.",
+  "caption": "Same 6% contribution, with and without a 50%-up-to-6% match. The assumed 5% return is a simplification, not a forecast."
+ },
+ {
+  "type": "line",
+  "title": "Share of employer match you own, by years of service",
+  "x": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "series": [
+   {
+    "name": "3-year cliff",
+    "values": [
+     0,
+     0,
+     0,
+     100,
+     100,
+     100,
+     100
+    ]
+   },
+   {
+    "name": "6-year graded",
+    "values": [
+     0,
+     0,
+     20,
+     40,
+     60,
+     80,
+     100
+    ]
+   }
+  ],
+  "yfmt": "%",
+  "xlabel": "Years of service",
+  "note": "Maximum schedules per IRC 411(a)(2)(B) as summarized by the IRS.",
+  "alt": "Line chart of the two longest vesting schedules the IRS allows for matching contributions: a three-year cliff and a six-year graded schedule.",
+  "caption": "Plans may vest faster than these schedules, including immediately. Your own contributions are always 100% vested."
+ },
+ {
+  "type": "bar",
+  "title": "IRS retirement limits: 2026 vs 2027",
+  "x": [
+   "401(k) deferral",
+   "401(k) catch-up (50+)",
+   "IRA"
+  ],
+  "series": [
+   {
+    "name": "2026",
+    "values": [
+     24500,
+     8000,
+     7500
+    ]
+   },
+   {
+    "name": "2027",
+    "values": [
+     25500,
+     8500,
+     7500
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Source: IRS news release on 2027 limits.",
+  "alt": "Bar chart comparing 2026 and 2027 IRS limits: the 401(k) deferral limit rises from $24,500 to $25,500, catch-up from $8,000 to $8,500, IRA unchanged at $7,500.",
+  "caption": "As of December 2026 the IRS lists $25,500 for 2027 401(k) deferrals, up from $24,500 in 2026. The IRA limit stays at $7,500."
+ }
+]

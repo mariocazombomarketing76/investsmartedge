@@ -37,6 +37,7 @@ def render(spec, out):
             ax.bar(range(len(x)), s["values"], 0.6, bottom=bottom, color=COLORS[i % 6], label=s["name"])
             bottom = [b + v for b, v in zip(bottom, s["values"])]
         ax.set_xticks(range(len(x))); ax.set_xticklabels(x)
+        ax.set_ylim(top=max(bottom) * 1.2)
     else:
         raise ValueError("unknown chart type " + kind)
     ax.set_title(spec["title"], fontsize=16, fontweight="bold", loc="left", color="#0f172a", pad=14)
@@ -47,7 +48,9 @@ def render(spec, out):
     for sp in ("top", "right"): ax.spines[sp].set_visible(False)
     for sp in ("left", "bottom"): ax.spines[sp].set_color("#cbd5e1")
     ax.tick_params(colors="#475569", labelsize=11)
-    if len(spec["series"]) > 1: ax.legend(frameon=False, fontsize=11)
+    if len(spec["series"]) > 1:
+        if kind == "stacked": ax.legend(frameon=False, fontsize=11, loc="upper center", ncol=len(spec["series"]))
+        else: ax.legend(frameon=False, fontsize=11)
     note = spec.get("note", "")
     fig.text(0.01, 0.01, (note + "  " if note else "") + "investsmartedge.com - illustration, not a forecast", fontsize=9, color="#64748b")
     fig.tight_layout(rect=(0, 0.04, 1, 1))

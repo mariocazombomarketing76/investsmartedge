@@ -1,0 +1,128 @@
+[
+ {
+  "type": "stacked",
+  "title": "$4,000 take-home pay under different splits",
+  "x": [
+   "50/30/20",
+   "60/25/15",
+   "65/25/10",
+   "70/20/10"
+  ],
+  "series": [
+   {
+    "name": "Needs",
+    "values": [
+     2000,
+     2400,
+     2600,
+     2800
+    ]
+   },
+   {
+    "name": "Wants",
+    "values": [
+     1200,
+     1000,
+     1000,
+     800
+    ]
+   },
+   {
+    "name": "Savings and extra debt",
+    "values": [
+     800,
+     600,
+     400,
+     400
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Needs / wants / savings split",
+  "alt": "Stacked bar chart showing how $4,000 a month divides between needs, wants and savings under four splits, from 50/30/20 to 70/20/10.",
+  "caption": "When needs take more than half, protect some savings first and trim wants, instead of dropping savings to zero."
+ },
+ {
+  "type": "bar",
+  "title": "Where the average US household's spending went, 2024",
+  "x": [
+   "Housing",
+   "Transportation",
+   "Food",
+   "Healthcare",
+   "Everything else"
+  ],
+  "series": [
+   {
+    "name": "Share of total spending",
+    "values": [
+     33.4,
+     17.0,
+     12.9,
+     7.9,
+     28.8
+    ]
+   }
+  ],
+  "yfmt": "%",
+  "note": "Source: BLS Consumer Expenditure Survey, 2024.",
+  "alt": "Bar chart of 2024 average household spending shares from the BLS: housing 33.4%, transportation 17.0%, food 12.9%, healthcare 7.9%, everything else 28.8%.",
+  "caption": "Shares are of total spending, not of take-home pay, and they are averages across all US households. Use them as context, not a target."
+ },
+ {
+  "type": "line",
+  "title": "Savings after 10 years: $400 vs $800 a month (5% a year, illustrative)",
+  "x": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "series": [
+   {
+    "name": "$800 a month (20%)",
+    "values": [
+     0,
+     9823,
+     20149,
+     31003,
+     42412,
+     54405,
+     67011,
+     80263,
+     94192,
+     108835,
+     124226
+    ]
+   },
+   {
+    "name": "$400 a month (10%)",
+    "values": [
+     0,
+     4912,
+     10074,
+     15501,
+     21206,
+     27202,
+     33506,
+     40131,
+     47096,
+     54417,
+     62113
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Years",
+  "note": "Assumes a constant 5% annual return.",
+  "alt": "Line chart showing balances over 10 years: saving $800 a month reaches about $124,000 and saving $400 a month about $62,000 at an assumed 5% return.",
+  "caption": "Saving 20% of a $4,000 paycheck puts in $96,000 over ten years; 10% puts in $48,000. Growth assumption is illustrative only."
+ }
+]
