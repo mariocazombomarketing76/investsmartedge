@@ -172,7 +172,7 @@ def header(active):
 FOOT = f'''
 </main>
 <footer class="site-footer"><div class="wrap">
-<a href="/">Home</a><a href="/guides">Guides</a><a href="/calculators">Calculators</a><a href="/free-checklist">Free Checklist</a><a href="/about">About</a><a href="/editorial-policy">Editorial Policy</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer &amp; Affiliate Disclosure</a>
+<a href="/">Home</a><a href="/guides">Guides</a><a href="/calculators">Calculators</a><a href="/free-checklist">Free Checklist</a><a href="/about">About</a><a href="/about-the-editor">About the Editor</a><a href="/editorial-policy">Editorial Policy</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer &amp; Affiliate Disclosure</a>
 <p>&copy; 2026 {NAME}. Educational content only. We are not financial advisors. Investing involves risk, including the possible loss of money.</p>
 </div></footer>
 </body>
@@ -352,6 +352,8 @@ for p in PAGES:
     ld = [crumb_ld([("Home", "/"), (p["title"], path)])]
     if p.get("kind") == "tool":
         ld.append({"@context": "https://schema.org", "@type": "WebApplication", "name": p["title"], "url": SITE + path, "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": p["description"]})
+    if p["slug"] == "about-the-editor":
+        ld.append({"@context": "https://schema.org", "@type": "ProfilePage", "url": SITE + path, "mainEntity": {"@type": "Person", "name": "Mário Cazombo", "jobTitle": "Editor, InvestSmartEdge", "url": SITE + path, "sameAs": ["https://www.linkedin.com/in/mario-cazombo-b97666178"], "worksFor": {"@type": "Organization", "name": NAME, "url": SITE}}})
     if p["slug"] == "about":
         ld.append({"@context": "https://schema.org", "@type": "AboutPage", "name": "About " + NAME, "url": SITE + path})
     if p.get("kind") == "hub":
