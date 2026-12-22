@@ -136,6 +136,7 @@ def head(title, desc, path, otype="website", ld=None, noindex=False, image=None)
 <meta name="description" content="{d}">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{canon}">
+<meta name="p:domain_verify" content="6d672afb70668d07cbc1577996aef855"/>
 <meta name="theme-color" content="#0b6b4f">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">
