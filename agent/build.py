@@ -318,7 +318,7 @@ def build_article(a):
 {crumbs}
 <p class="tag" style="margin-top:20px">{a["tag"]}</p>
 <h1>{H.escape(a["title"])}</h1>
-<p class="meta">By <a href="/editorial-policy">{AUTHOR}</a> &middot; Published {fmt_date(a["published"])}{upd} &middot; {mins} min read</p>
+<p class="meta">By <a href="/about-the-editor" rel="author">Mário Cazombo</a> &middot; Published {fmt_date(a["published"])}{upd} &middot; {mins} min read</p>
 <figure class="hero-img"><img src="/img/{a["slug"]}.jpg" width="1200" height="630" alt="{H.escape(a["title"], quote=True)}" fetchpriority="high" decoding="async"></figure>
 {toc}
 {inner}
@@ -330,7 +330,7 @@ def build_article(a):
 </div>'''
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"][:110], "description": a["description"],
            "datePublished": a["published"], "dateModified": a["updated"], "image": img,
-           "author": {"@type": "Organization", "name": AUTHOR, "url": SITE + "/about"},
+           "author": {"@type": "Person", "name": "Mário Cazombo", "url": SITE + "/about-the-editor", "sameAs": ["https://www.linkedin.com/in/mario-cazombo-b97666178"]},
            "publisher": {"@type": "Organization", "name": NAME, "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "/logo-512.png"}},
            "mainEntityOfPage": SITE + path},
           crumb_ld([("Home", "/"), ("Guides", "/guides"), (a["title"], path)])]
@@ -385,7 +385,7 @@ hld = [{"@context": "https://schema.org", "@graph": [
 write("/", head(NAME + " | Beginner Investing & Personal Finance", "Plain-English guides to budgeting, saving, paying off debt and starting to invest. Free calculators included. Built for beginners.", "/", "website", hld) + header("/") + home + FOOT, prio="1.0")
 
 # ---------------------------------------------------------------- assets
-for f in ["style.css", "favicon.svg", "logo-512.png", "og-image.png", "ads.txt", "calc.js", "google44feeeda8cc172ef.html", "_redirects"]:
+for f in ["style.css", "favicon.svg", "logo-512.png", "og-image.png", "ads.txt", "calc.js", "google44feeeda8cc172ef.html", "_redirects", "mario-cazombo.jpg"]:
     shutil.copy(os.path.join(AG, "assets", f), os.path.join(PUB, f))
 shutil.copy(os.path.join(AG, "assets", "beginner-money-checklist.pdf"), os.path.join(PUB, "beginner-money-checklist.pdf"))
 def rss():

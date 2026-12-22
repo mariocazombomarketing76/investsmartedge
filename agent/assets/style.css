@@ -77,3 +77,5 @@ form.calc{background:var(--soft);padding:8px 22px 22px;border-radius:12px;margin
 .fig img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #e2e8f0;aspect-ratio:1100/600;background:#fff}
 .fig figcaption{font-size:14px;color:#475569;margin-top:8px}
 .faq h3{margin-top:22px;font-size:19px}
+.editor-photo{float:right;width:220px;height:auto;margin:0 0 16px 24px;border-radius:12px;border:1px solid #e2e8f0}
+@media(max-width:600px){.editor-photo{float:none;display:block;margin:0 0 16px;width:180px}}

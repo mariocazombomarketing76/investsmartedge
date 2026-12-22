@@ -35,7 +35,7 @@ Before writing: research the keyword. Search the web for the keyword, read what 
 Body: no H1 (template adds it). Start with a 2-3 sentence direct answer containing the keyword. 5-9 `<h2>` sections (keyword or close variation in at least one; `<h3>` allowed), a verified worked example, "Common mistakes", a one-line next step. Do NOT write the FAQ in the body: put 4-6 real questions (from People also ask) in the `faq` field, each answer 40-90 words; build.py renders it as the last section with FAQPage JSON-LD.
 Figures: 3-6 per article. Put markers `{{fig:1}}`, `{{fig:2}}`... in the body and create `agent/content/figures/<slug>.json` (list of specs, see agent/figures.py: line/bar/stacked, title, x, series, yfmt, alt, caption). All numbers must be computed by code you ran (print them) or taken from an official source. `alt` is a descriptive sentence (>= 20 chars) saying what the chart shows. Captions are required. Charts say "illustration, not a forecast" automatically.
 Links: >= 8 internal links (`/slug` to articles/calculators; warn < 8, fail < 6) and 2-4 external links in the text to official reference sources (IRS, CFPB, SEC/Investor.gov, FDIC...). External links only to allowlisted domains, never to competitors.
-Byline: leave as is (InvestSmartEdge Editorial Team). NEVER invent a person, bio or credentials.
+Byline: rendered by build.py as "By Mário Cazombo" (the real editor, links to /about-the-editor). NEVER invent another person, bio or credentials, and never present the editor as a financial professional.
 Each new/upgraded article also gets an inbound link from 1-2 related existing articles.
 Remove `"qa":"legacy"` once the article meets the v2 spec with 0 FAIL.
 
