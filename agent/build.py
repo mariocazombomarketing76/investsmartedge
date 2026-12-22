@@ -382,7 +382,7 @@ hld = [{"@context": "https://schema.org", "@graph": [
 write("/", head(NAME + " | Beginner Investing & Personal Finance", "Plain-English guides to budgeting, saving, paying off debt and starting to invest. Free calculators included. Built for beginners.", "/", "website", hld) + header("/") + home + FOOT, prio="1.0")
 
 # ---------------------------------------------------------------- assets
-for f in ["style.css", "favicon.svg", "logo-512.png", "og-image.png", "ads.txt", "calc.js"]:
+for f in ["style.css", "favicon.svg", "logo-512.png", "og-image.png", "ads.txt", "calc.js", "google44feeeda8cc172ef.html"]:
     shutil.copy(os.path.join(AG, "assets", f), os.path.join(PUB, f))
 shutil.copy(os.path.join(AG, "assets", "beginner-money-checklist.pdf"), os.path.join(PUB, "beginner-money-checklist.pdf"))
 def rss():

@@ -25,7 +25,7 @@ pages = {}
 for f in glob.glob(os.path.join(ROOT, "agent/content/pages/*.json")):
     p = json.load(open(f, encoding="utf-8")); pages[p["slug"]] = p
 
-html_files = {os.path.basename(f)[:-5]: open(f, encoding="utf-8").read() for f in glob.glob(PUB + "/*.html")}
+html_files = {os.path.basename(f)[:-5]: open(f, encoding="utf-8").read() for f in glob.glob(PUB + "/*.html") if not os.path.basename(f).startswith("google")}
 valid_paths = {"/"} | {"/" + k for k in html_files if k not in ("index", "404")}
 for extra in ("/style.css", "/calc.js", "/favicon.svg", "/logo-512.png", "/og-image.png", "/robots.txt", "/sitemap.xml", "/ads.txt", "/beginner-money-checklist.pdf", "/feed.xml"):
     valid_paths.add(extra)
