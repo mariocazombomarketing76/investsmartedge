@@ -40,7 +40,7 @@ Each new/upgraded article also gets an inbound link from 1-2 related existing ar
 Remove `"qa":"legacy"` once the article meets the v2 spec with 0 FAIL.
 
 Automatic extras (build.py): hero image, Pinterest pin 1000x1500 at /pins/<slug>.jpg, RSS feed /feed.xml (with pin image, for Pinterest auto-publish), TOC, related articles, newsletter form.
-Per article also write `agent/social/<slug>.md` with: 3 Pinterest pin titles + descriptions (keyword-rich, <100 / <500 chars) and 1 draft Quora answer (80% genuinely helpful, 1 natural mention of the article, disclose that we run the site). The owner posts Quora answers manually; never automate Quora.
+Per article also write `agent/social/<slug>.md` with: 3 Pinterest pin titles + descriptions (keyword-rich, <100 / <500 chars) and 1 draft Quora answer (80% genuinely helpful, 1 natural mention of the article, disclose that we run the site). Also add 1 LinkedIn post draft (hook line, 3-5 short lines of real value, no link in the post body: say 'link in the first comment', then the comment text with the article URL) and 2 short comment templates the owner can adapt when commenting on relevant niche posts. The owner posts Quora answers and LinkedIn posts/comments manually; never automate Quora or LinkedIn (their terms forbid it).
 
 ## Run types
 - CONTENT (Mon and Thu): take the next unused topic in `agent/backlog.json` (mark it `done` with the slug), research with the official sources, write one new article, build, QA, push, verify.
