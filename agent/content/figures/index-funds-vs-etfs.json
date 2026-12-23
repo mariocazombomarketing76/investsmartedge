@@ -1,0 +1,107 @@
+[
+ {
+  "type": "line",
+  "title": "$500 a month for 30 years at three expense ratios",
+  "x": [
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30
+  ],
+  "series": [
+   {
+    "name": "0.03% expense ratio",
+    "values": [
+     0,
+     35769,
+     86400,
+     158069,
+     259517,
+     403118,
+     606387
+    ]
+   },
+   {
+    "name": "0.20% expense ratio",
+    "values": [
+     0,
+     35612,
+     85596,
+     155755,
+     254229,
+     392448,
+     586452
+    ]
+   },
+   {
+    "name": "1.00% expense ratio",
+    "values": [
+     0,
+     34885,
+     81940,
+     145409,
+     231020,
+     346497,
+     502258
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Years",
+  "note": "Assumes 7% a year before costs.",
+  "alt": "Line chart of account balances over 30 years for three expense ratios; the 1.00% line ends about $104,000 below the 0.03% line.",
+  "caption": "Same contributions and the same assumed 7% return before costs; only the expense ratio changes. After 30 years the balances are about $606,000, $586,000 and $502,000."
+ },
+ {
+  "type": "bar",
+  "title": "Growth lost to fund costs over 30 years",
+  "x": [
+   "0.03%",
+   "0.20%",
+   "1.00%"
+  ],
+  "series": [
+   {
+    "name": "Lost vs. a no-fee fund",
+    "values": [
+     3598,
+     23534,
+     107728
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Expense ratio (assumed)",
+  "note": "$500 a month, 7% a year before costs.",
+  "alt": "Bar chart showing growth lost to costs over 30 years: about $3,598 at 0.03%, $23,534 at 0.20% and $107,728 at 1.00%.",
+  "caption": "Compared with a hypothetical no-fee fund, a 1.00% expense ratio costs about $107,700 over 30 years in this example."
+ },
+ {
+  "type": "bar",
+  "title": "Yearly cost of each $10,000 invested",
+  "x": [
+   "0.03%",
+   "0.15%",
+   "0.20%",
+   "1.00%"
+  ],
+  "series": [
+   {
+    "name": "Dollars per year",
+    "values": [
+     3,
+     15,
+     20,
+     100
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Expense ratio (assumed)",
+  "alt": "Bar chart showing the yearly cost per $10,000 invested: $3 at 0.03%, $15 at 0.15%, $20 at 0.20% and $100 at 1.00%.",
+  "caption": "The expense ratio is deducted from fund assets each year, so you never see a bill, but the dollars add up as your balance grows."
+ }
+]

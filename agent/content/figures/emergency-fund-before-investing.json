@@ -1,0 +1,113 @@
+[
+ {
+  "type": "bar",
+  "title": "Emergency fund targets by months of essentials ($3,200 a month)",
+  "x": [
+   "1 month",
+   "3 months",
+   "6 months"
+  ],
+  "series": [
+   {
+    "name": "Target amount",
+    "values": [
+     3200,
+     9600,
+     19200
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Months of essential expenses covered",
+  "note": "Hypothetical household with $3,200 of monthly essentials.",
+  "alt": "Bar chart showing emergency fund targets of $3,200, $9,600 and $19,200 for one, three and six months of essential expenses.",
+  "caption": "Targets for a household with $3,200 in monthly essentials. Your own total of housing, food, utilities, transport, insurance and minimum debt payments sets your numbers."
+ },
+ {
+  "type": "line",
+  "title": "Saving toward a $9,600 fund at three monthly amounts",
+  "x": [
+   0,
+   3,
+   6,
+   9,
+   12,
+   15,
+   18,
+   21,
+   24
+  ],
+  "series": [
+   {
+    "name": "$300 a month",
+    "values": [
+     0,
+     900,
+     1800,
+     2700,
+     3600,
+     4500,
+     5400,
+     6300,
+     7200
+    ]
+   },
+   {
+    "name": "$500 a month",
+    "values": [
+     0,
+     1500,
+     3000,
+     4500,
+     6000,
+     7500,
+     9000,
+     9600,
+     9600
+    ]
+   },
+   {
+    "name": "$800 a month",
+    "values": [
+     0,
+     2400,
+     4800,
+     7200,
+     9600,
+     9600,
+     9600,
+     9600,
+     9600
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Months",
+  "note": "Ignores interest earned.",
+  "alt": "Line chart of savings balances over 24 months, showing $800 a month reaching $9,600 in 12 months, $500 in 20 months and $300 in 32 months.",
+  "caption": "At $800 a month the three-month target arrives in 12 months, at $500 in 20 months and at $300 in 32 months (the $300 line is still climbing at month 24)."
+ },
+ {
+  "type": "bar",
+  "title": "Total paid for a $1,500 repair",
+  "x": [
+   "Paid from savings",
+   "Card, $150 a month",
+   "Card, $75 a month"
+  ],
+  "series": [
+   {
+    "name": "Total paid",
+    "values": [
+     1500,
+     1672,
+     1886
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Assumes a 22% APR on the card; hypothetical.",
+  "alt": "Bar chart comparing the total cost of a $1,500 repair: $1,500 from savings, about $1,672 on a card at $150 a month, and about $1,886 at $75 a month.",
+  "caption": "With an assumed 22% APR, the same repair costs about $172 extra at $150 a month and about $386 extra at $75 a month."
+ }
+]

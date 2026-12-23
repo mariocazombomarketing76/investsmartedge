@@ -1,0 +1,125 @@
+[
+ {
+  "type": "stacked",
+  "title": "Three illustrative mixes by time horizon",
+  "x": [
+   "Long horizon",
+   "Medium horizon",
+   "Short horizon"
+  ],
+  "series": [
+   {
+    "name": "U.S. stocks",
+    "values": [
+     60,
+     45,
+     30
+    ]
+   },
+   {
+    "name": "International stocks",
+    "values": [
+     30,
+     20,
+     10
+    ]
+   },
+   {
+    "name": "Bonds",
+    "values": [
+     10,
+     35,
+     60
+    ]
+   }
+  ],
+  "yfmt": "%",
+  "note": "Examples only, not recommendations.",
+  "alt": "Stacked bar chart of three example mixes: long horizon 60/30/10, medium horizon 45/20/35 and short horizon 30/10/60 in U.S. stocks, international stocks and bonds.",
+  "caption": "The same three funds can be weighted differently; longer horizons generally allow more stocks, shorter goals call for more bonds and cash."
+ },
+ {
+  "type": "bar",
+  "title": "Target mix vs. mix after one year of drift",
+  "x": [
+   "U.S. stocks",
+   "International stocks",
+   "Bonds"
+  ],
+  "series": [
+   {
+    "name": "Target",
+    "values": [
+     60,
+     20,
+     20
+    ]
+   },
+   {
+    "name": "After one year",
+    "values": [
+     63.5,
+     18.5,
+     18.0
+    ]
+   }
+  ],
+  "yfmt": "%",
+  "note": "Hypothetical returns of 20%, 5% and 2%.",
+  "alt": "Bar chart comparing a 60/20/20 target with the drifted mix of 63.5% U.S. stocks, 18.5% international stocks and 18.0% bonds.",
+  "caption": "After an assumed year of 20%, 5% and 2% returns, the $10,000 portfolio is worth $11,340 and has drifted toward U.S. stocks."
+ },
+ {
+  "type": "bar",
+  "title": "Directing $6,000 of new money back to target",
+  "x": [
+   "U.S. stocks",
+   "International stocks",
+   "Bonds"
+  ],
+  "series": [
+   {
+    "name": "New contribution needed",
+    "values": [
+     3204,
+     1368,
+     1428
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "alt": "Bar chart showing how $6,000 of new contributions restores a 60/20/20 mix: $3,204 to U.S. stocks, $1,368 to international stocks and $1,428 to bonds.",
+  "caption": "Directing new contributions toward under-weighted funds can rebalance without selling; here $6,000 restores the 60/20/20 targets."
+ },
+ {
+  "type": "bar",
+  "title": "Balance after $500 a month: low-cost mix vs. higher-cost",
+  "x": [
+   "10 years",
+   "20 years",
+   "30 years"
+  ],
+  "series": [
+   {
+    "name": "0.04% a year",
+    "values": [
+     81762,
+     229929,
+     498432
+    ]
+   },
+   {
+    "name": "0.50% a year",
+    "values": [
+     79754,
+     217814,
+     456806
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Assumes 6% a year before costs.",
+  "alt": "Bar chart comparing balances after 10, 20 and 30 years for a 0.04% cost mix and a 0.50% cost mix; the gap reaches about $41,600 at 30 years.",
+  "caption": "With identical contributions and an assumed 6% return before costs, the lower-cost mix ends about $41,600 ahead after 30 years."
+ }
+]
