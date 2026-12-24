@@ -1,0 +1,129 @@
+[
+ {
+  "type": "bar",
+  "title": "Where one $2,500 paycheck goes (hypothetical)",
+  "x": [
+   "Net pay",
+   "Fed tax*",
+   "State tax*",
+   "Soc. Sec.",
+   "Medicare",
+   "401(k)",
+   "Health"
+  ],
+  "series": [
+   {
+    "name": "Per pay period",
+    "values": [
+     1806.4,
+     200,
+     85,
+     148.8,
+     34.8,
+     125,
+     100
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "ylabel": "Dollars per paycheck",
+  "note": "*Assumed placeholders. Rates: IRS Topic 751.",
+  "alt": "Bar chart splitting a $2,500 biweekly paycheck into net pay of $1,806.40 and deductions for taxes, a 401(k) and health insurance.",
+  "caption": "On a $2,500 gross paycheck with a 5% 401(k) and $100 health premium, net pay is $1,806.40; federal and state tax amounts are assumed for illustration."
+ },
+ {
+  "type": "bar",
+  "title": "The same paycheck has three different wage figures",
+  "x": [
+   "Gross pay",
+   "Social Security and Medicare wages",
+   "Federal income tax wages"
+  ],
+  "series": [
+   {
+    "name": "Wages",
+    "values": [
+     2500,
+     2400,
+     2275
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "ylabel": "Dollars per paycheck",
+  "alt": "Bar chart showing gross pay of $2,500, Social Security and Medicare wages of $2,400 and federal income tax wages of $2,275 for the example paycheck.",
+  "caption": "The cafeteria-plan premium lowers both wage figures; the traditional 401(k) lowers only the federal income tax wages."
+ },
+ {
+  "type": "bar",
+  "title": "Social Security tax by salary, 2027 wage base",
+  "x": [
+   "$50k",
+   "$100k",
+   "$150k",
+   "$200k",
+   "$250k"
+  ],
+  "series": [
+   {
+    "name": "Employee share (6.2%)",
+    "values": [
+     3100,
+     6200,
+     9300,
+     11923,
+     11923
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Annual wages",
+  "ylabel": "Employee Social Security tax",
+  "note": "Wage base $192,300 for 2027 (SSA, as of Dec 2026).",
+  "alt": "Bar chart showing employee Social Security tax rising with salary up to $150k and then flattening at about $11,923 once earnings pass the wage base.",
+  "caption": "Social Security tax stops growing once wages pass the yearly cap; Medicare has no cap."
+ },
+ {
+  "type": "line",
+  "title": "Year to date: gross pay vs take-home pay",
+  "x": [
+   "4",
+   "8",
+   "12",
+   "16",
+   "20",
+   "24",
+   "26"
+  ],
+  "series": [
+   {
+    "name": "YTD gross",
+    "values": [
+     10000,
+     20000,
+     30000,
+     40000,
+     50000,
+     60000,
+     65000
+    ]
+   },
+   {
+    "name": "YTD net",
+    "values": [
+     7225.6,
+     14451.2,
+     21676.8,
+     28902.4,
+     36128.0,
+     43353.6,
+     46966.4
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Pay periods completed",
+  "alt": "Line chart showing year-to-date gross pay reaching $65,000 and year-to-date net pay reaching $46,966 after 26 pay periods.",
+  "caption": "Using the example stub, 26 paychecks of $2,500 gross become $46,966.40 of net pay."
+ }
+]
