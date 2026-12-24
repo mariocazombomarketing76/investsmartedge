@@ -1,0 +1,109 @@
+[
+ {
+  "type": "bar",
+  "title": "Price of a 3% bond with 9 years left, by market rate",
+  "x": [
+   "2%",
+   "3%",
+   "4%",
+   "5%"
+  ],
+  "series": [
+   {
+    "name": "Price per $1,000 face value",
+    "values": [
+     1081.99,
+     1000.0,
+     925.04,
+     856.47
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Computed from the Investor.gov example.",
+  "alt": "Bar chart of a 3 percent coupon bond price with nine years left: $1,082 if market rates are 2 percent, $1,000 at 3, $925 at 4 and $856 at 5.",
+  "caption": "Rising rates push the price below $1,000; falling rates push it above."
+ },
+ {
+  "type": "bar",
+  "title": "$10,000 after a hypothetical bad year (stocks -30%, bonds +2%)",
+  "x": [
+   "100/0",
+   "80/20",
+   "60/40",
+   "40/60",
+   "20/80"
+  ],
+  "series": [
+   {
+    "name": "Value after the year",
+    "values": [
+     7000,
+     7640,
+     8280,
+     8920,
+     9560
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Stock/bond mix; hypothetical returns.",
+  "alt": "Bar chart of a $10,000 portfolio after a hypothetical year with stocks down 30 percent and bonds up 2 percent: $7,000 all stocks down to $9,560 at 20 percent stocks.",
+  "caption": "The more stocks in the mix, the larger the drop in a bad year."
+ },
+ {
+  "type": "line",
+  "title": "$10,000 over 30 years at assumed steady returns",
+  "x": [
+   "Yr 0",
+   "Yr 5",
+   "Yr 10",
+   "Yr 15",
+   "Yr 20",
+   "Yr 25",
+   "Yr 30"
+  ],
+  "series": [
+   {
+    "name": "100% stocks (7%)",
+    "values": [
+     10000,
+     14026,
+     19672,
+     27590,
+     38697,
+     54274,
+     76123
+    ]
+   },
+   {
+    "name": "60/40 (5.8%)",
+    "values": [
+     10000,
+     13256,
+     17573,
+     23296,
+     30883,
+     40939,
+     54271
+    ]
+   },
+   {
+    "name": "30/70 (4.9%)",
+    "values": [
+     10000,
+     12702,
+     16134,
+     20494,
+     26032,
+     33066,
+     42001
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Assumed returns: stocks 7%, bonds 4%.",
+  "alt": "Line chart of $10,000 growing over 30 years at assumed steady returns: about $76,000 for all stocks at 7 percent, $54,000 for a 60/40 mix and $42,000 for a 30/70 mix.",
+  "caption": "Assumed, perfectly steady returns; real returns vary year to year and can be negative."
+ }
+]

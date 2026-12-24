@@ -1,0 +1,133 @@
+[
+ {
+  "type": "line",
+  "title": "Buying power of $100 in today's dollars",
+  "x": [
+   "Yr 0",
+   "Yr 5",
+   "Yr 10",
+   "Yr 15",
+   "Yr 20",
+   "Yr 25",
+   "Yr 30"
+  ],
+  "series": [
+   {
+    "name": "2% inflation",
+    "values": [
+     100.0,
+     90.57,
+     82.03,
+     74.3,
+     67.3,
+     60.95,
+     55.21
+    ]
+   },
+   {
+    "name": "3% inflation",
+    "values": [
+     100.0,
+     86.26,
+     74.41,
+     64.19,
+     55.37,
+     47.76,
+     41.2
+    ]
+   },
+   {
+    "name": "4% inflation",
+    "values": [
+     100.0,
+     82.19,
+     67.56,
+     55.53,
+     45.64,
+     37.51,
+     30.83
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Assumed rates.",
+  "alt": "Line chart of the buying power of $100 over 30 years at 2, 3 and 4 percent inflation, falling to about $55, $41 and $31 respectively.",
+  "caption": "At 3% inflation, $100 buys about what $55 buys today after 20 years and about $41 after 30."
+ },
+ {
+  "type": "bar",
+  "title": "$10,000 after 20 years, in today's dollars (3% inflation)",
+  "x": [
+   "0% cash",
+   "2% savings",
+   "4% savings",
+   "7% invested"
+  ],
+  "series": [
+   {
+    "name": "Value in today's dollars",
+    "values": [
+     5537,
+     8227,
+     12132,
+     21426
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Assumed returns.",
+  "alt": "Bar chart of the inflation-adjusted value of $10,000 after 20 years: $5,537 at 0 percent, $8,227 at 2 percent, $12,132 at 4 percent and $21,426 at 7 percent.",
+  "caption": "Only returns above the 3% assumed inflation rate grow what the money can buy."
+ },
+ {
+  "type": "line",
+  "title": "A $500 monthly grocery bill over 10 years",
+  "x": [
+   "Yr 0",
+   "Yr 2",
+   "Yr 4",
+   "Yr 6",
+   "Yr 8",
+   "Yr 10"
+  ],
+  "series": [
+   {
+    "name": "2% inflation",
+    "values": [
+     500.0,
+     520.2,
+     541.22,
+     563.08,
+     585.83,
+     609.5
+    ]
+   },
+   {
+    "name": "3% inflation",
+    "values": [
+     500.0,
+     530.45,
+     562.75,
+     597.03,
+     633.39,
+     671.96
+    ]
+   },
+   {
+    "name": "3.7% inflation",
+    "values": [
+     500.0,
+     537.68,
+     578.21,
+     621.79,
+     668.65,
+     719.05
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Assumed rates.",
+  "alt": "Line chart of a $500 monthly grocery bill growing over ten years at 2, 3 and 3.7 percent inflation, reaching about $610, $672 and $719.",
+  "caption": "Ten years of 3.7% inflation (the November 2026 12-month rate, if it persisted) turns $500 into about $719."
+ }
+]

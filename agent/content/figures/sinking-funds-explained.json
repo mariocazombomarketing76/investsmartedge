@@ -1,0 +1,147 @@
+[
+ {
+  "type": "bar",
+  "title": "Monthly set-aside by goal ($3,480 a year = $290 a month)",
+  "x": [
+   "Vacation",
+   "Insurance",
+   "Car",
+   "Gifts",
+   "Medical",
+   "Subscriptions"
+  ],
+  "series": [
+   {
+    "name": "Save each month",
+    "values": [
+     100,
+     60,
+     50,
+     40,
+     30,
+     10
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical costs.",
+  "alt": "Bar chart of monthly sinking fund amounts: vacation $100, insurance $60, car $50, gifts $40, medical $30 and subscriptions $10, totaling $290.",
+  "caption": "Each goal is its yearly cost divided by 12; the six together come to $290 a month."
+ },
+ {
+  "type": "bar",
+  "title": "When the bills land vs a flat $290 a month",
+  "x": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "series": [
+   {
+    "name": "Bills due",
+    "values": [
+     720,
+     180,
+     450,
+     0,
+     120,
+     1200,
+     0,
+     180,
+     150,
+     0,
+     240,
+     240
+    ]
+   },
+   {
+    "name": "Saved per month",
+    "values": [
+     290,
+     290,
+     290,
+     290,
+     290,
+     290,
+     290,
+     290,
+     290,
+     290,
+     290,
+     290
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical timing.",
+  "alt": "Bar chart comparing a flat $290 monthly saving with uneven bill amounts across twelve months, with large bills in January, March and June.",
+  "caption": "Savings are flat but bills are lumpy: January ($720) and June ($1,200) exceed what one month of saving covers."
+ },
+ {
+  "type": "line",
+  "title": "Fund balance in year one: start at $0 vs a $930 head-start",
+  "x": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "series": [
+   {
+    "name": "Start at $0",
+    "values": [
+     -430,
+     -320,
+     -480,
+     -190,
+     -20,
+     -930,
+     -640,
+     -530,
+     -390,
+     -100,
+     -50,
+     0
+    ]
+   },
+   {
+    "name": "Start with $930",
+    "values": [
+     500,
+     610,
+     450,
+     740,
+     910,
+     0,
+     290,
+     400,
+     540,
+     830,
+     880,
+     930
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical timing.",
+  "alt": "Line chart of a sinking fund balance over twelve months; starting at zero it falls as low as negative $930 in June, while a $930 head-start keeps it at or above zero.",
+  "caption": "With no cushion the balance is negative from January through November; a $930 head-start keeps it at or above zero."
+ }
+]

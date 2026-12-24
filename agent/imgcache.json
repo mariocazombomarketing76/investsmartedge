@@ -5,7 +5,7 @@
  "sinking-funds-explained": "205626675e5b1c0fcecff14fd5438af4",
  "simple-three-fund-portfolio": "2b7c53be644aeeb14802629bde888994",
  "roth-vs-traditional-ira": "ee71c53228794aea676486eb619ad653",
- "inflation-explained-for-beginners": "1129db41ddb6540f2accf759e8ffdbc8",
+ "inflation-explained-for-beginners": "bbe7aae5c9fb5662e1ec52158a89e753",
  "index-funds-vs-etfs": "cfd9fe8c99c8e0da943b9c12668e6426",
  "how-to-start-investing-with-100-dollars": "f230bde0bacd2f7e12d9c1b7696fb6a1",
  "how-much-to-save-for-retirement": "695eaa4056124905d26cd01f32881168",
@@ -22,7 +22,7 @@
  "pin-sinking-funds-explained": "pin:205626675e5b1c0fcecff14fd5438af4",
  "pin-simple-three-fund-portfolio": "pin:2b7c53be644aeeb14802629bde888994",
  "pin-roth-vs-traditional-ira": "pin:ee71c53228794aea676486eb619ad653",
- "pin-inflation-explained-for-beginners": "pin:1129db41ddb6540f2accf759e8ffdbc8",
+ "pin-inflation-explained-for-beginners": "pin:bbe7aae5c9fb5662e1ec52158a89e753",
  "pin-index-funds-vs-etfs": "pin:cfd9fe8c99c8e0da943b9c12668e6426",
  "pin-how-to-start-investing-with-100-dollars": "pin:f230bde0bacd2f7e12d9c1b7696fb6a1",
  "pin-how-much-to-save-for-retirement": "pin:695eaa4056124905d26cd01f32881168",
@@ -52,5 +52,14 @@
  "index-funds-vs-etfs-fig3.png": "8f3dfcc69cd1b47ad34c5934272a9b39",
  "emergency-fund-before-investing-fig1.png": "7ff41c3c9cae8719cc5213f9e3e6facb",
  "emergency-fund-before-investing-fig2.png": "c324d7c4279afc2c106d1decdccc7cdf",
- "emergency-fund-before-investing-fig3.png": "0e77f443ea2137f4ae5cb1eeef74fc28"
+ "emergency-fund-before-investing-fig3.png": "0e77f443ea2137f4ae5cb1eeef74fc28",
+ "stocks-vs-bonds-for-beginners-fig1.png": "9bce7de53af9d5a499064e6ce1642857",
+ "stocks-vs-bonds-for-beginners-fig2.png": "23cbce9059c301a80fba03ed75ec5e1c",
+ "stocks-vs-bonds-for-beginners-fig3.png": "d1e101666a1819ee956606bde676e0cb",
+ "sinking-funds-explained-fig1.png": "3eb53c584285f8b26b23a93faf641563",
+ "sinking-funds-explained-fig2.png": "0cb8ecf02a536572c7e1066baaa11f9e",
+ "sinking-funds-explained-fig3.png": "f6d021e83f796035e65373feb33064f3",
+ "inflation-explained-for-beginners-fig1.png": "febe285796b8a1830caf393447d04f13",
+ "inflation-explained-for-beginners-fig2.png": "53d1ac401deab3e2ad6dab1b0f0b5638",
+ "inflation-explained-for-beginners-fig3.png": "7f562af8605ea884c8f0a0a57a7d8f8a"
 }
