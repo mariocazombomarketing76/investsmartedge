@@ -1,0 +1,121 @@
+[
+ {
+  "type": "bar",
+  "title": "What goes into a FICO score (approximate weights)",
+  "x": [
+   "Payment history",
+   "Amounts owed",
+   "Length of history",
+   "New credit",
+   "Credit mix"
+  ],
+  "series": [
+   {
+    "name": "Weight",
+    "values": [
+     35,
+     30,
+     15,
+     10,
+     10
+    ]
+   }
+  ],
+  "yfmt": "%",
+  "note": "Source: myFICO.",
+  "alt": "Bar chart of FICO score factor weights: payment history 35 percent, amounts owed 30 percent, length of credit history 15 percent, new credit 10 percent and credit mix 10 percent.",
+  "caption": "Payment history and amounts owed together are 65 percent of the score."
+ },
+ {
+  "type": "bar",
+  "title": "Credit utilization before and after paying Card A down to $600",
+  "x": [
+   "Card A",
+   "Card B",
+   "All cards"
+  ],
+  "series": [
+   {
+    "name": "Before",
+    "values": [
+     75,
+     10,
+     36
+    ]
+   },
+   {
+    "name": "After",
+    "values": [
+     30,
+     10,
+     18
+    ]
+   }
+  ],
+  "yfmt": "%",
+  "note": "Hypothetical limits $2,000 and $3,000.",
+  "alt": "Grouped bar chart of utilization: Card A falls from 75 to 30 percent, Card B stays at 10 percent, and overall utilization falls from 36 to 18 percent after a $900 payment.",
+  "caption": "A $900 payment on the maxed-out card cuts total utilization from 36% to 18%."
+ },
+ {
+  "type": "line",
+  "title": "$1,500 card balance at a hypothetical 24% APR: $50 vs $150 a month",
+  "x": [
+   "Start",
+   "M1",
+   "M2",
+   "M3",
+   "M4",
+   "M5",
+   "M6",
+   "M7",
+   "M8",
+   "M9",
+   "M10",
+   "M11",
+   "M12"
+  ],
+  "series": [
+   {
+    "name": "Pay $50 a month",
+    "values": [
+     1500,
+     1480,
+     1460,
+     1439,
+     1418,
+     1396,
+     1374,
+     1351,
+     1328,
+     1305,
+     1281,
+     1257,
+     1232
+    ]
+   },
+   {
+    "name": "Pay $150 a month",
+    "values": [
+     1500,
+     1380,
+     1258,
+     1133,
+     1005,
+     876,
+     743,
+     608,
+     470,
+     329,
+     186,
+     40,
+     0
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical rate, no new purchases.",
+  "alt": "Line chart of a $1,500 card balance over 12 months at a hypothetical 24 percent rate; paying $50 a month leaves about $1,232 while paying $150 a month reaches zero.",
+  "caption": "At $150 a month the balance is cleared in 12 months with about $191 of interest; at $50 about $1,232 is still owed."
+ }
+]

@@ -1,6 +1,6 @@
 {
  "what-is-dollar-cost-averaging": "ee0c93d513e6bafae9e170336dfe14c1",
- "stop-living-paycheck-to-paycheck": "28447d6eaa9c15adf700a92cd48427ed",
+ "stop-living-paycheck-to-paycheck": "367d470c7c32e9ee9c29bbe8851cd2b2",
  "stocks-vs-bonds-for-beginners": "888b0e17e974e8bdaae63b47b8c3aa17",
  "sinking-funds-explained": "205626675e5b1c0fcecff14fd5438af4",
  "simple-three-fund-portfolio": "2b7c53be644aeeb14802629bde888994",
@@ -17,7 +17,7 @@
  "budgeting-50-30-20-rule": "8aa63a09c1e54d94046ddcb19df6b31a",
  "401k-employer-match": "5286891d59bf84ddef06c3a3b094ef34",
  "pin-what-is-dollar-cost-averaging": "pin:ee0c93d513e6bafae9e170336dfe14c1",
- "pin-stop-living-paycheck-to-paycheck": "pin:28447d6eaa9c15adf700a92cd48427ed",
+ "pin-stop-living-paycheck-to-paycheck": "pin:367d470c7c32e9ee9c29bbe8851cd2b2",
  "pin-stocks-vs-bonds-for-beginners": "pin:888b0e17e974e8bdaae63b47b8c3aa17",
  "pin-sinking-funds-explained": "pin:205626675e5b1c0fcecff14fd5438af4",
  "pin-simple-three-fund-portfolio": "pin:2b7c53be644aeeb14802629bde888994",
@@ -67,5 +67,14 @@
  "how-to-read-a-pay-stub-fig3.png": "b5a5a162272509496985c368268c42f6",
  "how-to-read-a-pay-stub-fig1.png": "9088a6ab5b1fd48b5425a8c37fbaf74f",
  "how-to-read-a-pay-stub-fig2.png": "389cecffb83b75ca3957d74fdf72b13a",
- "how-to-read-a-pay-stub-fig4.png": "b556dfb8295f6dadca1e7dc40e29d8f2"
+ "how-to-read-a-pay-stub-fig4.png": "b556dfb8295f6dadca1e7dc40e29d8f2",
+ "stop-living-paycheck-to-paycheck-fig1.png": "f8fd285e385484434595d0050b0e9f5c",
+ "stop-living-paycheck-to-paycheck-fig2.png": "2fba1f6e1fea06a8e97046d9954b459c",
+ "stop-living-paycheck-to-paycheck-fig3.png": "52d019b147b3320d2b5929fbb5e9bada",
+ "how-to-start-investing-with-100-dollars-fig1.png": "b09892d978c452b88c5cd155dfbd4e93",
+ "how-to-start-investing-with-100-dollars-fig2.png": "1500de87a199a3f333ba5b07f9497d1f",
+ "how-to-start-investing-with-100-dollars-fig3.png": "5e9771f241fbb6f15cb98880c23470c1",
+ "how-credit-scores-work-fig1.png": "60aad388f9076bf1c2dbd5294d0c8b47",
+ "how-credit-scores-work-fig2.png": "656f7dabf21d2dbcccde4b4325137b35",
+ "how-credit-scores-work-fig3.png": "799beb608227b5c2b369b12d3da9642c"
 }

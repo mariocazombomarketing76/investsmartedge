@@ -1,0 +1,225 @@
+[
+ {
+  "type": "bar",
+  "title": "Hypothetical month: $2,650 of bills from $3,200 take-home",
+  "x": [
+   "Rent",
+   "Car",
+   "Groceries",
+   "Utilities",
+   "Phone",
+   "Insurance",
+   "Gas and misc."
+  ],
+  "series": [
+   {
+    "name": "Monthly cost",
+    "values": [
+     1200,
+     350,
+     600,
+     150,
+     80,
+     120,
+     150
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical household.",
+  "alt": "Bar chart of a hypothetical monthly budget: rent $1,200, car $350, groceries $600, utilities $150, phone $80, insurance $120 and gas and miscellaneous $150, totaling $2,650.",
+  "caption": "The bills total $2,650 of the $3,200 take-home pay, leaving $550 a month."
+ },
+ {
+  "type": "line",
+  "title": "Checking balance by day: original due dates vs moved dates",
+  "x": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "series": [
+   {
+    "name": "Original due dates",
+    "values": [
+     500,
+     500,
+     500,
+     500,
+     150,
+     150,
+     150,
+     150,
+     150,
+     70,
+     70,
+     -230,
+     -230,
+     -230,
+     1370,
+     1370,
+     1370,
+     1370,
+     1370,
+     1220,
+     1220,
+     1220,
+     1220,
+     1220,
+     1100,
+     1100,
+     800,
+     650,
+     650,
+     650
+    ]
+   },
+   {
+    "name": "Car, phone and insurance moved to day 16",
+    "values": [
+     500,
+     500,
+     500,
+     500,
+     500,
+     500,
+     500,
+     500,
+     500,
+     500,
+     500,
+     200,
+     200,
+     200,
+     1800,
+     1250,
+     1250,
+     1250,
+     1250,
+     1100,
+     1100,
+     1100,
+     1100,
+     1100,
+     1100,
+     1100,
+     800,
+     650,
+     650,
+     650
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Day of month",
+  "note": "Hypothetical timing.",
+  "alt": "Line chart of a checking balance over 30 days; with original due dates it falls to negative $230 on day 12, while moving three bills to day 16 keeps the low point at positive $200.",
+  "caption": "Same income, same bills, same $650 ending balance: moving three due dates lifts the lowest point from -$230 to +$200."
+ },
+ {
+  "type": "line",
+  "title": "Buffer after 12 months by monthly amount saved",
+  "x": [
+   "Start",
+   "M1",
+   "M2",
+   "M3",
+   "M4",
+   "M5",
+   "M6",
+   "M7",
+   "M8",
+   "M9",
+   "M10",
+   "M11",
+   "M12"
+  ],
+  "series": [
+   {
+    "name": "$100 a month",
+    "values": [
+     0,
+     100,
+     200,
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     900,
+     1000,
+     1100,
+     1200
+    ]
+   },
+   {
+    "name": "$250 a month",
+    "values": [
+     0,
+     250,
+     500,
+     750,
+     1000,
+     1250,
+     1500,
+     1750,
+     2000,
+     2250,
+     2500,
+     2750,
+     3000
+    ]
+   },
+   {
+    "name": "$50 a month",
+    "values": [
+     0,
+     50,
+     100,
+     150,
+     200,
+     250,
+     300,
+     350,
+     400,
+     450,
+     500,
+     550,
+     600
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Deposits only, no interest.",
+  "alt": "Line chart of savings buffer growth over 12 months: $50 a month reaches $600, $100 a month reaches $1,200 and $250 a month reaches $3,000.",
+  "caption": "At $100 a month the buffer passes $500 in month five and reaches $1,200 by month 12."
+ }
+]

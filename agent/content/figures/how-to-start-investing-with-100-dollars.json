@@ -1,0 +1,123 @@
+[
+ {
+  "type": "bar",
+  "title": "Ending balance by annual fund fee ($100 + $25 a month, 5% before fees)",
+  "x": [
+   "After 10 years",
+   "After 20 years",
+   "After 30 years"
+  ],
+  "series": [
+   {
+    "name": "0.05% fee",
+    "values": [
+     4036,
+     10485,
+     21055
+    ]
+   },
+   {
+    "name": "0.25% fee",
+    "values": [
+     3991,
+     10242,
+     20285
+    ]
+   },
+   {
+    "name": "1.00% fee",
+    "values": [
+     3830,
+     9392,
+     17683
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical 5% return.",
+  "alt": "Grouped bar chart comparing ending balances at three annual fees after 10, 20 and 30 years; after 30 years the balance is $21,055 at 0.05%, $20,285 at 0.25% and $17,683 at 1.00%.",
+  "caption": "The same deposits end about $3,400 apart after 30 years depending on the fee."
+ },
+ {
+  "type": "bar",
+  "title": "Ending balance by monthly contribution (after $100 start)",
+  "x": [
+   "After 10 years",
+   "After 20 years",
+   "After 30 years"
+  ],
+  "series": [
+   {
+    "name": "$25 a month",
+    "values": [
+     4036,
+     10485,
+     21055
+    ]
+   },
+   {
+    "name": "$50 a month",
+    "values": [
+     7907,
+     20702,
+     41670
+    ]
+   },
+   {
+    "name": "$100 a month",
+    "values": [
+     15651,
+     41135,
+     82901
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical 5% return, 0.05% fee.",
+  "alt": "Grouped bar chart of ending balances for $25, $50 and $100 monthly contributions after 10, 20 and 30 years, reaching $21,055, $41,670 and $82,901 after 30 years.",
+  "caption": "Doubling the monthly deposit roughly doubles the result, since most of the balance is contributions."
+ },
+ {
+  "type": "line",
+  "title": "$100 + $25 a month: balance vs your own deposits",
+  "x": [
+   "Year 0",
+   "Year 5",
+   "Year 10",
+   "Year 15",
+   "Year 20",
+   "Year 25",
+   "Year 30"
+  ],
+  "series": [
+   {
+    "name": "Balance (5%, 0.05% fee)",
+    "values": [
+     100,
+     1826,
+     4036,
+     6864,
+     10485,
+     15121,
+     21055
+    ]
+   },
+   {
+    "name": "Your deposits",
+    "values": [
+     100,
+     1600,
+     3100,
+     4600,
+     6100,
+     7600,
+     9100
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical return.",
+  "alt": "Line chart of a $100 start plus $25 a month over 30 years, with the balance rising to $21,055 while total deposits reach $9,100, and the gap widening each year.",
+  "caption": "The gap between the lines is growth; it widens every year. Returns are not guaranteed."
+ }
+]
