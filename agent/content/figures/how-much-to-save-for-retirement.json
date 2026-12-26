@@ -1,0 +1,117 @@
+[
+ {
+  "type": "bar",
+  "title": "Monthly saving needed for a $450,000 target, by starting age",
+  "x": [
+   "Start at 30",
+   "Start at 40",
+   "Start at 50",
+   "Start at 55"
+  ],
+  "series": [
+   {
+    "name": "Monthly amount",
+    "values": [
+     444,
+     773,
+     1544,
+     2440
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical 4% real return, retire at 67.",
+  "alt": "Bar chart of the monthly amount needed to reach $450,000 by age 67: about $444 a month starting at 30, $773 at 40, $1,544 at 50 and $2,440 at 55.",
+  "caption": "The same target costs roughly five times as much per month if you start at 50 instead of 30."
+ },
+ {
+  "type": "line",
+  "title": "Balance by savings rate on a $60,000 income (today's dollars)",
+  "x": [
+   "Year 0",
+   "Year 5",
+   "Year 10",
+   "Year 15",
+   "Year 20",
+   "Year 25",
+   "Year 30",
+   "Year 35"
+  ],
+  "series": [
+   {
+    "name": "5% of pay ($250/mo)",
+    "values": [
+     0,
+     16575,
+     36812,
+     61523,
+     91694,
+     128532,
+     173512,
+     228433
+    ]
+   },
+   {
+    "name": "10% of pay ($500/mo)",
+    "values": [
+     0,
+     33149,
+     73625,
+     123045,
+     183387,
+     257065,
+     347025,
+     456865
+    ]
+   },
+   {
+    "name": "15% of pay ($750/mo)",
+    "values": [
+     0,
+     49724,
+     110437,
+     184568,
+     275081,
+     385597,
+     520537,
+     685298
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical 4% real return, flat real pay.",
+  "alt": "Line chart of retirement balances over 35 years at savings rates of 5, 10 and 15 percent of a $60,000 income, with the 15 percent line reaching about $685,000 and the 5 percent line about $228,000.",
+  "caption": "Doubling the savings rate roughly doubles the result; time lifts all three lines."
+ },
+ {
+  "type": "stacked",
+  "title": "Yearly retirement income in the example vs the $42,000 target",
+  "x": [
+   "Save 5%",
+   "Save 10%",
+   "Save 15%"
+  ],
+  "series": [
+   {
+    "name": "Social Security (about 40% of pay)",
+    "values": [
+     24000,
+     24000,
+     24000
+    ]
+   },
+   {
+    "name": "Income from savings (4% withdrawal)",
+    "values": [
+     10146,
+     20293,
+     30439
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical returns and withdrawal rate.",
+  "alt": "Stacked bar chart showing $24,000 of Social Security plus savings income of about $10,100, $20,300 and $30,400 for savings rates of 5, 10 and 15 percent, compared with a $42,000 income target.",
+  "caption": "In this example, saving about 9% to 10% of pay from age 30 closes the gap to the $42,000 target."
+ }
+]

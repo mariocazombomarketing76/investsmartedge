@@ -1,0 +1,118 @@
+[
+ {
+  "type": "bar",
+  "title": "Shares bought each month with $200 (5-month example)",
+  "x": [
+   "Month 1 ($50)",
+   "Month 2 ($40)",
+   "Month 3 ($25)",
+   "Month 4 ($40)",
+   "Month 5 ($50)"
+  ],
+  "series": [
+   {
+    "name": "Shares",
+    "values": [
+     4,
+     5,
+     8,
+     5,
+     4
+    ]
+   }
+  ],
+  "yfmt": "",
+  "note": "Hypothetical prices.",
+  "alt": "Bar chart showing a fixed $200 buying 4 shares at $50, 5 at $40, 8 at $25, 5 at $40 and 4 at $50, so the most shares are bought when the price is lowest.",
+  "caption": "A fixed dollar amount buys more shares when the price is low: 26 shares for $1,000, an average cost of about $38.46."
+ },
+ {
+  "type": "bar",
+  "title": "Value after 12 months: $1,200 lump sum vs $100 a month",
+  "x": [
+   "Steadily rising",
+   "Steadily falling",
+   "Falls then recovers"
+  ],
+  "series": [
+   {
+    "name": "Lump sum at start",
+    "values": [
+     1728,
+     672,
+     1200
+    ]
+   },
+   {
+    "name": "$100 a month",
+    "values": [
+     1435,
+     890,
+     1546
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical price paths; uninvested cash earns nothing.",
+  "alt": "Grouped bar chart comparing a $1,200 lump sum with $100 monthly purchases over three hypothetical price paths: $1,728 vs $1,435 when rising, $672 vs $890 when falling and $1,200 vs $1,546 when prices fall then recover.",
+  "caption": "Lump sum wins when prices rise; spreading purchases wins when prices fall first. Nobody knows the path in advance."
+ },
+ {
+  "type": "line",
+  "title": "Share price vs your average cost (fall-then-recover path)",
+  "x": [
+   "Month 1",
+   "Month 2",
+   "Month 3",
+   "Month 4",
+   "Month 5",
+   "Month 6",
+   "Month 7",
+   "Month 8",
+   "Month 9",
+   "Month 10",
+   "Month 11",
+   "Month 12"
+  ],
+  "series": [
+   {
+    "name": "Share price",
+    "values": [
+     50,
+     46,
+     42,
+     38,
+     34,
+     30,
+     30,
+     34,
+     38,
+     42,
+     46,
+     50
+    ]
+   },
+   {
+    "name": "Your average cost per share",
+    "values": [
+     50.0,
+     47.92,
+     45.77,
+     43.54,
+     41.23,
+     38.81,
+     37.25,
+     36.81,
+     36.94,
+     37.39,
+     38.03,
+     38.81
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical prices.",
+  "alt": "Line chart over 12 months: the share price falls from $50 to $30 and back to $50 while the average cost per share of monthly $100 purchases falls to about $38.81 and stays below the starting price.",
+  "caption": "When the price returns to $50, the average cost of about $38.81 leaves a gain, which the lump sum at $50 does not have."
+ }
+]

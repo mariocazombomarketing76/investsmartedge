@@ -1,0 +1,159 @@
+[
+ {
+  "type": "line",
+  "title": "$1,000 at 7%: compound vs simple interest",
+  "x": [
+   "Year 0",
+   "Year 5",
+   "Year 10",
+   "Year 15",
+   "Year 20",
+   "Year 25",
+   "Year 30"
+  ],
+  "series": [
+   {
+    "name": "Compound interest",
+    "values": [
+     1000,
+     1403,
+     1967,
+     2759,
+     3870,
+     5427,
+     7612
+    ]
+   },
+   {
+    "name": "Simple interest",
+    "values": [
+     1000,
+     1350,
+     1700,
+     2050,
+     2400,
+     2750,
+     3100
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical 7% rate.",
+  "alt": "Line chart of $1,000 at 7 percent over 30 years: compound interest reaches $7,612 while simple interest reaches $3,100, with the gap widening each year.",
+  "caption": "The lines start together and drift apart: compounding earns interest on earlier interest."
+ },
+ {
+  "type": "line",
+  "title": "$200 a month at 7%: balance vs your own deposits",
+  "x": [
+   "Year 0",
+   "Year 5",
+   "Year 10",
+   "Year 15",
+   "Year 20",
+   "Year 25",
+   "Year 30"
+  ],
+  "series": [
+   {
+    "name": "Balance",
+    "values": [
+     0,
+     14319,
+     34617,
+     63392,
+     104185,
+     162014,
+     243994
+    ]
+   },
+   {
+    "name": "Your deposits",
+    "values": [
+     0,
+     12000,
+     24000,
+     36000,
+     48000,
+     60000,
+     72000
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical 7%, compounded monthly.",
+  "alt": "Line chart of $200 monthly deposits at 7 percent: the balance reaches $243,994 after 30 years while total deposits are $72,000, so growth is the larger share.",
+  "caption": "About $172,000 of the 30-year balance is growth rather than deposits. Returns are never guaranteed."
+ },
+ {
+  "type": "bar",
+  "title": "Start early vs start late, same $200 a month at 7%",
+  "x": [
+   "Person A: 10 years of deposits, then stops",
+   "Person B: waits 10 years, deposits for 30"
+  ],
+  "series": [
+   {
+    "name": "Balance after 40 years",
+    "values": [
+     280968,
+     243994
+    ]
+   },
+   {
+    "name": "Total contributed",
+    "values": [
+     24000,
+     72000
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical 7%, compounded monthly.",
+  "alt": "Bar chart comparing two savers: Person A deposits $24,000 over 10 years and reaches about $280,968 after 40 years, while Person B deposits $72,000 over 30 years and reaches about $243,994.",
+  "caption": "Person A contributes a third as much and ends with more because early dollars compound longer."
+ },
+ {
+  "type": "line",
+  "title": "$3,000 card balance at 24% APR with no payments: interest owed",
+  "x": [
+   "Month 0",
+   "Month 2",
+   "Month 4",
+   "Month 6",
+   "Month 8",
+   "Month 10",
+   "Month 12"
+  ],
+  "series": [
+   {
+    "name": "Compounded daily",
+    "values": [
+     0,
+     123,
+     250,
+     381,
+     520,
+     664,
+     813
+    ]
+   },
+   {
+    "name": "Simple interest",
+    "values": [
+     0,
+     120,
+     240,
+     360,
+     480,
+     600,
+     720
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "note": "Hypothetical balance and rate.",
+  "alt": "Line chart of interest on a $3,000 balance at 24 percent APR with no payments: compounded daily it reaches about $813 after 12 months versus $720 under simple interest.",
+  "caption": "Daily compounding on a card adds about $93 more than simple interest over a year."
+ }
+]
