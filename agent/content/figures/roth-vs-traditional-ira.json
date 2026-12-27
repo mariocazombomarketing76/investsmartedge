@@ -1,0 +1,125 @@
+[
+ {
+  "type": "bar",
+  "title": "IRA contribution limits: 2025 vs 2026",
+  "x": [
+   "Contribution limit",
+   "Catch-up (age 50+)"
+  ],
+  "series": [
+   {
+    "name": "2025",
+    "values": [
+     7000,
+     1000
+    ]
+   },
+   {
+    "name": "2026",
+    "values": [
+     7500,
+     1100
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "alt": "Bar chart comparing the IRS IRA contribution limit and age 50 catch-up amount for 2025 and 2026, which rise from $7,000 to $7,500 and from $1,000 to $1,100.",
+  "caption": "IRS limits as of December 2026; the limit is shared across all your IRAs. Source: IRS 2026 cost-of-living announcement."
+ },
+ {
+  "type": "bar",
+  "title": "2026 Roth IRA income phase-out ranges (MAGI)",
+  "x": [
+   "Single / head of household",
+   "Married filing jointly"
+  ],
+  "series": [
+   {
+    "name": "Phase-out begins",
+    "values": [
+     153000,
+     242000
+    ]
+   },
+   {
+    "name": "Phase-out ends",
+    "values": [
+     168000,
+     252000
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "alt": "Bar chart of where the 2026 Roth IRA contribution phase-out begins and ends for single filers and for married couples filing jointly.",
+  "caption": "Direct Roth contributions are reduced inside the range and blocked above it. Source: IRS, as of December 2026."
+ },
+ {
+  "type": "bar",
+  "title": "$7,500 pre-tax over 30 years at a hypothetical 6%",
+  "x": [
+   "22% now, 22% later",
+   "22% now, 12% later",
+   "12% now, 22% later"
+  ],
+  "series": [
+   {
+    "name": "Roth",
+    "values": [
+     33599,
+     33599,
+     37907
+    ]
+   },
+   {
+    "name": "Traditional (after tax)",
+    "values": [
+     33599,
+     37907,
+     33599
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "alt": "Bar chart comparing Roth and Traditional IRA ending balances after tax for three tax-rate scenarios, showing the account with the lower tax rate ends higher and equal rates tie.",
+  "caption": "Hypothetical 6% annual growth, no fees, state tax ignored. Computed by code."
+ },
+ {
+  "type": "line",
+  "title": "$7,500 a year at a hypothetical 6%: balance vs contributions",
+  "x": [
+   "Year 5",
+   "Year 10",
+   "Year 15",
+   "Year 20",
+   "Year 25",
+   "Year 30"
+  ],
+  "series": [
+   {
+    "name": "Balance",
+    "values": [
+     42278,
+     98856,
+     174570,
+     275892,
+     411484,
+     592936
+    ]
+   },
+   {
+    "name": "Total contributed",
+    "values": [
+     37500,
+     75000,
+     112500,
+     150000,
+     187500,
+     225000
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "alt": "Line chart showing a retirement account balance growing faster than total contributions over 30 years at a hypothetical 6 percent return, widening the gap in later years.",
+  "caption": "End-of-year contributions of $7,500 at a hypothetical 6%. Returns are not guaranteed."
+ }
+]
