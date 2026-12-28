@@ -44,7 +44,7 @@
  },
  {
   "type": "bar",
-  "title": "Where the average US household's spending went, 2024",
+  "title": "Where the average US household's spending went, 2025",
   "x": [
    "Housing",
    "Transportation",
@@ -56,17 +56,17 @@
    {
     "name": "Share of total spending",
     "values": [
-     33.4,
-     17.0,
-     12.9,
+     33.9,
+     16.5,
+     13.0,
      7.9,
-     28.8
+     28.7
     ]
    }
   ],
   "yfmt": "%",
-  "note": "Source: BLS Consumer Expenditure Survey, 2024.",
-  "alt": "Bar chart of 2024 average household spending shares from the BLS: housing 33.4%, transportation 17.0%, food 12.9%, healthcare 7.9%, everything else 28.8%.",
+  "note": "Source: BLS Consumer Expenditure Survey, 2025 (released October 2026).",
+  "alt": "Bar chart of 2025 average household spending shares from the BLS: housing 33.9%, transportation 16.5%, food 13.0%, healthcare 7.9%, everything else 28.7%.",
   "caption": "Shares are of total spending, not of take-home pay, and they are averages across all US households. Use them as context, not a target."
  },
  {
