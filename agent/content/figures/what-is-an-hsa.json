@@ -1,0 +1,127 @@
+[
+ {
+  "type": "bar",
+  "title": "HSA contribution limits, 2026 vs 2027",
+  "x": [
+   "Self-only 2026",
+   "Self-only 2027",
+   "Family 2026",
+   "Family 2027"
+  ],
+  "series": [
+   {
+    "name": "Annual limit",
+    "values": [
+     4400,
+     4500,
+     8750,
+     9000
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "ylabel": "Dollars per year",
+  "alt": "Bar chart of IRS HSA contribution limits: $4,400 and $4,500 for self-only coverage in 2026 and 2027, and $8,750 and $9,000 for family coverage.",
+  "caption": "IRS limits per Publication 969 (2026) and Rev. Proc. 2026-24 (2027); add $1,000 if you are 55 or older. Excludes catch-up."
+ },
+ {
+  "type": "bar",
+  "title": "HDHP thresholds, 2026 vs 2027",
+  "x": [
+   "Min deductible, self",
+   "Min deductible, family",
+   "Out-of-pocket max, self",
+   "Out-of-pocket max, family"
+  ],
+  "series": [
+   {
+    "name": "2026",
+    "values": [
+     1700,
+     3400,
+     8500,
+     17000
+    ]
+   },
+   {
+    "name": "2027",
+    "values": [
+     1750,
+     3500,
+     8700,
+     17400
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "ylabel": "Dollars per year",
+  "alt": "Grouped bar chart comparing 2026 and 2027 high-deductible health plan minimum deductibles and out-of-pocket maximums for self-only and family coverage.",
+  "caption": "A plan must have at least the minimum deductible and cap out-of-pocket costs at no more than the maximum to be an HDHP; some marketplace bronze and catastrophic plans qualify regardless."
+ },
+ {
+  "type": "bar",
+  "title": "Federal tax saving from an HSA contribution (assumed 22% rate)",
+  "x": [
+   "Self-only $4,400",
+   "Family $8,750"
+  ],
+  "series": [
+   {
+    "name": "Estimated saving",
+    "values": [
+     968,
+     1925
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "ylabel": "Dollars saved",
+  "note": "The 22% rate is an assumption.",
+  "alt": "Bar chart showing an estimated federal income tax saving of $968 on a $4,400 HSA contribution and $1,925 on an $8,750 contribution at an assumed 22 percent rate.",
+  "caption": "Computed as contribution times an assumed 22% federal marginal rate; your rate and state rules may differ."
+ },
+ {
+  "type": "line",
+  "title": "Contributions vs balance at an assumed 5% return",
+  "x": [
+   "0",
+   "5",
+   "10",
+   "15",
+   "20",
+   "25",
+   "30"
+  ],
+  "series": [
+   {
+    "name": "Total contributed",
+    "values": [
+     0,
+     22000,
+     44000,
+     66000,
+     88000,
+     110000,
+     132000
+    ]
+   },
+   {
+    "name": "Balance at 5% (assumed)",
+    "values": [
+     0,
+     24313,
+     55343,
+     94946,
+     145490,
+     209999,
+     292331
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Years",
+  "ylabel": "Dollars",
+  "alt": "Line chart comparing total HSA contributions of $4,400 a year with a balance growing at an assumed 5 percent return over 30 years.",
+  "caption": "Illustration only: $4,400 contributed at the end of each year; the 5% return is hypothetical and not a forecast."
+ }
+]
