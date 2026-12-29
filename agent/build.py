@@ -121,6 +121,17 @@ def ext_rel(html):
     return re.sub(r"<a [^>]*>", fix, html)
 
 
+GA_SNIPPET = r'''<script async src="https://www.googletagmanager.com/gtag/js?id=G-S8T4KB096V"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],wait_for_update:500});
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('js',new Date());gtag('config','G-S8T4KB096V');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~="sponsored"]');if(a){gtag('event','affiliate_click',{link_url:a.href,page_path:location.pathname});}});
+document.addEventListener('DOMContentLoaded',function(){var m=document.getElementById('success-message');if(m&&window.MutationObserver){new MutationObserver(function(){if(m.offsetParent!==null&&!m.dataset.sent){m.dataset.sent='1';gtag('event','newsletter_signup',{page_path:location.pathname});}}).observe(m,{attributes:true,attributeFilter:['class','style']});}});
+</script>'''
+
+
 def head(title, desc, path, otype="website", ld=None, noindex=False, image=None):
     canon = SITE + path
     robots = "noindex,follow" if noindex else "index,follow,max-image-preview:large"
@@ -152,6 +163,7 @@ def head(title, desc, path, otype="website", ld=None, noindex=False, image=None)
 <meta name="twitter:description" content="{d}">
 <meta name="twitter:image" content="{img}">
 <link rel="stylesheet" href="/style.css">
+{GA_SNIPPET}
 <!-- ADSENSE: after approval, paste the Google ads script here -->
 {ldh}</head>
 '''
