@@ -172,7 +172,7 @@ def header(active):
 FOOT = f'''
 </main>
 <footer class="site-footer"><div class="wrap">
-<a href="/">Home</a><a href="/guides">Guides</a><a href="/calculators">Calculators</a><a href="/free-checklist">Free Checklist</a><a href="/about">About</a><a href="/about-the-editor">About the Editor</a><a href="/editorial-policy">Editorial Policy</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer &amp; Affiliate Disclosure</a>
+<a href="/">Home</a><a href="/start-here">Start Here</a><a href="/guides">Guides</a><a href="/calculators">Calculators</a><a href="/free-checklist">Free Checklist</a><a href="/about">About</a><a href="/about-the-editor">About the Editor</a><a href="/editorial-policy">Editorial Policy</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer &amp; Affiliate Disclosure</a>
 <p>&copy; 2026 {NAME}. Educational content only. We are not financial advisors. Investing involves risk, including the possible loss of money.</p>
 </div></footer>
 </body>
@@ -364,7 +364,7 @@ for p in PAGES:
 write("/404", head("Page not found | " + NAME, "Page not found.", "/404", noindex=True) + header(None) + '<section><div class="wrap narrow"><h1>Page not found</h1><p>The page you are looking for does not exist or has moved. Try the <a href="/guides">guides</a> or go to the <a href="/">homepage</a>.</p></div></section>' + FOOT, fname="404.html", index=False)
 
 # guides
-g = '<section><div class="wrap"><h1>Beginner Investing &amp; Personal Finance Guides</h1><p>Plain-English guides on budgeting, saving, debt, and starting to invest. New to this? Begin with <a href="/how-to-start-investing-with-100-dollars">how to start investing with $100</a>, or try our <a href="/calculators">free calculators</a>.</p></div></section>'
+g = '<section><div class="wrap"><h1>Beginner Investing &amp; Personal Finance Guides</h1><p>Plain-English guides on budgeting, saving, debt, and starting to invest. New to this? Follow the <a href="/start-here">Start Here roadmap</a>, begin with <a href="/how-to-start-investing-with-100-dollars">how to start investing with $100</a>, or try our <a href="/calculators">free calculators</a>.</p></div></section>'
 for i, c in enumerate(CATS):
     g += f'<section class="{"soft" if i == 0 else ""}"><div class="wrap"><h2>{c}</h2><div class="grid">' + "".join(card(a) for a in ARTS if a["tag"] == c) + "</div></div></section>"
 write("/guides", head("Beginner Investing & Personal Finance Guides | " + NAME, "Browse plain-English guides on budgeting, saving, paying off debt, and starting to invest, written for beginners.", "/guides", "website",
