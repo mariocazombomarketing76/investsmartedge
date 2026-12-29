@@ -10,6 +10,13 @@
   "status": "done"
  },
  {
+  "slug": "how-to-research-an-etf-or-stock-as-a-beginner",
+  "tag": "Investing Basics",
+  "status": "todo",
+  "priority": "high",
+  "note": "Covers the old finviz-review/stock-screener search intent: expense ratio, holdings, index tracked, fund size, how to read a fund fact sheet. Educational, no trading signals, no tool review."
+ },
+ {
   "slug": "how-to-build-credit-from-scratch",
   "tag": "Personal Finance",
   "status": "todo"
