@@ -1,0 +1,125 @@
+[
+ {
+  "type": "line",
+  "title": "What fees can do to $10,000 over 20 years",
+  "x": [
+   "0",
+   "5",
+   "10",
+   "15",
+   "20"
+  ],
+  "series": [
+   {
+    "name": "0.05% annual fee",
+    "values": [
+     10000,
+     13351,
+     17824,
+     23797,
+     31770
+    ]
+   },
+   {
+    "name": "0.50% annual fee",
+    "values": [
+     10000,
+     13070,
+     17081,
+     22325,
+     29178
+    ]
+   },
+   {
+    "name": "1.00% annual fee",
+    "values": [
+     10000,
+     12763,
+     16289,
+     20789,
+     26533
+    ]
+   }
+  ],
+  "xlabel": "Years invested",
+  "ylabel": "Balance",
+  "yfmt": "$",
+  "note": "Assumes 6% yearly return before fees, no deposits.",
+  "alt": "Line chart of a $10,000 balance over 20 years at a 6% assumed return before fees, comparing annual fees of 0.05%, 0.50% and 1.00%, with the lowest fee ending highest.",
+  "caption": "Hypothetical growth of $10,000 at an assumed 6% yearly return before fees, with no deposits; the gap widens every year. Calculated by our code, not a forecast."
+ },
+ {
+  "type": "bar",
+  "title": "First-year fund cost on $10,000 by expense ratio",
+  "x": [
+   "0.03%",
+   "0.20%",
+   "0.50%",
+   "1.00%"
+  ],
+  "series": [
+   {
+    "name": "Dollars per year",
+    "values": [
+     3,
+     20,
+     50,
+     100
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "ylabel": "Dollars per $10,000",
+  "alt": "Bar chart showing the yearly dollar cost of owning a fund on $10,000 at expense ratios of 0.03%, 0.20%, 0.50% and 1.00%: $3, $20, $50 and $100.",
+  "caption": "Expense ratio multiplied by $10,000. Illustrative ratios, not specific funds; brokerage commissions are separate."
+ },
+ {
+  "type": "bar",
+  "title": "Round-trip cost of a bid-ask spread on a $5,000 trade",
+  "x": [
+   "$0.01 spread",
+   "$0.05 spread",
+   "$0.50 spread"
+  ],
+  "series": [
+   {
+    "name": "Dollars lost",
+    "values": [
+     1,
+     5,
+     50
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "ylabel": "Dollars",
+  "alt": "Bar chart of the cost of buying at the ask and selling at the bid on a $5,000 position in a $50 share: $1 for a one-cent spread, $5 for five cents and $50 for fifty cents.",
+  "caption": "Illustrative: 100 shares at $50, bought at the ask and sold immediately at the bid. Spreads vary by fund and by day."
+ },
+ {
+  "type": "bar",
+  "title": "Annual cost shown in a shareholder report example",
+  "x": [
+   "$10,000",
+   "$25,000",
+   "$50,000",
+   "$100,000"
+  ],
+  "series": [
+   {
+    "name": "Dollars per year",
+    "values": [
+     90,
+     225,
+     450,
+     900
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "ylabel": "Dollars per year",
+  "xlabel": "Account value",
+  "alt": "Bar chart scaling the SEC's shareholder report example of $90 per $10,000 invested, which is 0.89% a year, to account values of $10,000, $25,000, $50,000 and $100,000.",
+  "caption": "Scales the Investor.gov example of $90 per $10,000 (0.89%) using the bulletin's own method of dividing your balance by $10,000."
+ }
+]
