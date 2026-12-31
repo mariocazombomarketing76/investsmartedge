@@ -1,0 +1,302 @@
+{
+ "401k-employer-match": {
+  "board": "Beginner Investing",
+  "icon": "coins",
+  "A": {
+   "hook": "Are You Missing Your 401(k) Match?",
+   "sub": "How employer match works, with a worked example",
+   "cta": "SEE HOW IT WORKS"
+  },
+  "B": {
+   "hook": "401(k) Match: Don't Leave It on the Table",
+   "sub": "Match formulas, vesting and real numbers",
+   "cta": "READ THE GUIDE"
+  },
+  "titleB": "401(k) Match 101: What It Is and How to Get All of It"
+ },
+ "budgeting-50-30-20-rule": {
+  "board": "Budgeting Tips for Beginners",
+  "icon": "percent",
+  "A": {
+   "hook": "Budgeting Made Simple: The 50/30/20 Rule",
+   "sub": "A worked example on $4,000 of take-home pay",
+   "cta": "TRY THE RULE"
+  },
+  "B": {
+   "hook": "No Budget Yet? Start With 50/30/20",
+   "sub": "Needs, wants and savings in three buckets",
+   "cta": "GET THE EXAMPLE"
+  },
+  "titleB": "How to Start a Budget With the 50/30/20 Rule (Worked Example)"
+ },
+ "compound-interest-explained": {
+  "board": "Beginner Investing",
+  "icon": "chart",
+  "A": {
+   "hook": "Why Starting Early Beats Starting Big",
+   "sub": "Compound interest explained with real examples",
+   "cta": "SEE THE NUMBERS"
+  },
+  "B": {
+   "hook": "$200 a Month for 30 Years: What Happens?",
+   "sub": "Compound vs simple interest, computed",
+   "cta": "SEE THE MATH"
+  },
+  "titleB": "Compound Interest Explained: See What $200 a Month Becomes"
+ },
+ "debt-snowball-vs-avalanche": {
+  "board": "Debt Payoff Plans",
+  "icon": "target",
+  "A": {
+   "hook": "Snowball or Avalanche: Which Debt Method Wins?",
+   "sub": "Payoff dates and total interest compared",
+   "cta": "COMPARE THEM"
+  },
+  "B": {
+   "hook": "Pay Off Debt Your Way",
+   "sub": "Snowball vs avalanche, and a simple way to choose",
+   "cta": "CHOOSE YOUR METHOD"
+  },
+  "titleB": "Debt Snowball vs Avalanche: Choose the Payoff Method That Fits You"
+ },
+ "emergency-fund-before-investing": {
+  "board": "Saving Money Ideas",
+  "icon": "shield",
+  "A": {
+   "hook": "Emergency Fund First? How Much Cash to Save",
+   "sub": "Before you start investing",
+   "cta": "FIND YOUR NUMBER"
+  },
+  "B": {
+   "hook": "Invest First or Save Cash First?",
+   "sub": "A worked example and where to keep the cash",
+   "cta": "READ THE ANSWER"
+  },
+  "titleB": "Should You Build an Emergency Fund Before Investing?"
+ },
+ "high-yield-savings-accounts": {
+  "board": "Saving Money Ideas",
+  "icon": "coins",
+  "A": {
+   "hook": "Is Your Savings Account Paying Enough?",
+   "sub": "High-yield savings accounts explained",
+   "cta": "SEE WHAT TO COMPARE"
+  },
+  "B": {
+   "hook": "High-Yield Savings: How to Choose One",
+   "sub": "FDIC and NCUA insurance, fees and rates",
+   "cta": "READ THE GUIDE"
+  },
+  "titleB": "High-Yield Savings Accounts: What to Compare Before You Open One"
+ },
+ "how-credit-scores-work": {
+  "board": "Debt Payoff Plans",
+  "icon": "gauge",
+  "A": {
+   "hook": "What Really Moves Your Credit Score?",
+   "sub": "The five FICO factors, explained",
+   "cta": "SEE THE 5 FACTORS"
+  },
+  "B": {
+   "hook": "5 Things That Shape Your Credit Score",
+   "sub": "Utilization, late payments and more",
+   "cta": "IMPROVE YOURS"
+  },
+  "titleB": "How to Improve Your Credit Score: The 5 FICO Factors Explained"
+ },
+ "how-much-to-save-for-retirement": {
+  "board": "Beginner Investing",
+  "icon": "calendar",
+  "A": {
+   "hook": "How Much Do You Really Need to Retire?",
+   "sub": "Find your number in 4 steps",
+   "cta": "FIND YOUR NUMBER"
+  },
+  "B": {
+   "hook": "Retirement Savings: A 4-Step Way to Find Your Target",
+   "sub": "Income target, Social Security, monthly savings",
+   "cta": "START THE 4 STEPS"
+  },
+  "titleB": "How Much to Save for Retirement: Find Your Number in 4 Steps"
+ },
+ "how-to-read-a-pay-stub": {
+  "board": "Budgeting Tips for Beginners",
+  "icon": "document",
+  "A": {
+   "hook": "Confused by Your Pay Stub? Read It in 5 Minutes",
+   "sub": "Gross pay, deductions and net pay",
+   "cta": "DECODE YOUR PAY STUB"
+  },
+  "B": {
+   "hook": "Why Is Your Paycheck Smaller Than Expected?",
+   "sub": "FICA, withholding and deductions explained",
+   "cta": "SEE WHERE IT GOES"
+  },
+  "titleB": "Why Is My Paycheck Smaller? How to Read a Pay Stub"
+ },
+ "how-to-research-an-etf-or-stock-as-a-beginner": {
+  "board": "Beginner Investing",
+  "icon": "magnifier",
+  "A": {
+   "hook": "Before You Buy: How to Research an ETF or Stock",
+   "sub": "A beginner's checklist",
+   "cta": "GET THE CHECKLIST"
+  },
+  "B": {
+   "hook": "ETF or Stock? Check These Things First",
+   "sub": "Fees, holdings and filings in plain English",
+   "cta": "READ THE CHECKLIST"
+  },
+  "titleB": "How to Research an ETF or Stock: A Beginner's Checklist"
+ },
+ "how-to-start-investing-with-100-dollars": {
+  "board": "Beginner Investing",
+  "icon": "coins",
+  "A": {
+   "hook": "Start Investing With Just $100",
+   "sub": "A beginner's step-by-step guide",
+   "cta": "START HERE"
+  },
+  "B": {
+   "hook": "Only $100? Here's How to Start Investing",
+   "sub": "Account, low-cost index fund, fees and risk",
+   "cta": "SEE THE STEPS"
+  },
+  "titleB": "How to Start Investing With $100: A Beginner's Step-by-Step Guide"
+ },
+ "index-funds-vs-etfs": {
+  "board": "Beginner Investing",
+  "icon": "pie",
+  "A": {
+   "hook": "Index Funds vs ETFs: Which Fits You?",
+   "sub": "Costs, taxes and trading compared",
+   "cta": "COMPARE THEM"
+  },
+  "B": {
+   "hook": "Index Fund or ETF? The Real Differences",
+   "sub": "With a worked 30-year fee example",
+   "cta": "SEE THE DIFFERENCES"
+  },
+  "titleB": "Index Funds vs ETFs: Differences, Costs and How to Choose"
+ },
+ "inflation-explained-for-beginners": {
+  "board": "Saving Money Ideas",
+  "icon": "trend_down",
+  "A": {
+   "hook": "Why Your Money Buys Less Every Year",
+   "sub": "Inflation explained for beginners",
+   "cta": "SEE HOW IT WORKS"
+  },
+  "B": {
+   "hook": "What Is Inflation? A 5-Minute Explainer",
+   "sub": "CPI, buying power and a worked example",
+   "cta": "READ THE EXPLAINER"
+  },
+  "titleB": "What Is Inflation? Why Your Money Buys Less Over Time"
+ },
+ "roth-vs-traditional-ira": {
+  "board": "Beginner Investing",
+  "icon": "calendar",
+  "A": {
+   "hook": "Roth or Traditional IRA: Which One Fits You?",
+   "sub": "Limits, income rules and a worked example",
+   "cta": "COMPARE THEM"
+  },
+  "B": {
+   "hook": "Pay Tax Now or Later? Roth vs Traditional IRA",
+   "sub": "A plain-English comparison",
+   "cta": "SEE WHICH FITS"
+  },
+  "titleB": "Roth IRA vs Traditional IRA: Which One Fits You?"
+ },
+ "simple-three-fund-portfolio": {
+  "board": "Beginner Investing",
+  "icon": "pie",
+  "A": {
+   "hook": "A 3-Fund Portfolio Anyone Can Understand",
+   "sub": "Example mixes by time horizon",
+   "cta": "SEE THE 3 FUNDS"
+  },
+  "B": {
+   "hook": "Keep Investing Simple With Just Three Funds",
+   "sub": "How it works and how to rebalance",
+   "cta": "READ THE GUIDE"
+  },
+  "titleB": "Simple Three-Fund Portfolio: How It Works for Beginners"
+ },
+ "sinking-funds-explained": {
+  "board": "Budgeting Tips for Beginners",
+  "icon": "calendar",
+  "A": {
+   "hook": "Stop Being Surprised by Annual Bills",
+   "sub": "Sinking funds explained",
+   "cta": "BUILD YOURS"
+  },
+  "B": {
+   "hook": "Save for Big Expenses Without Stress",
+   "sub": "How to size each sinking fund",
+   "cta": "SEE HOW"
+  },
+  "titleB": "Sinking Funds: How to Save for Predictable Expenses"
+ },
+ "stocks-vs-bonds-for-beginners": {
+  "board": "Beginner Investing",
+  "icon": "chart",
+  "A": {
+   "hook": "Stocks vs Bonds: What Beginners Should Know",
+   "sub": "How each earns and what the risks are",
+   "cta": "COMPARE THEM"
+  },
+  "B": {
+   "hook": "Stocks or Bonds? A Plain-English Guide",
+   "sub": "With a stress test of different mixes",
+   "cta": "READ THE GUIDE"
+  },
+  "titleB": "Stocks vs Bonds for Beginners: How Each Works and the Risks"
+ },
+ "stop-living-paycheck-to-paycheck": {
+  "board": "Budgeting Tips for Beginners",
+  "icon": "calendar",
+  "A": {
+   "hook": "Escape the Paycheck-to-Paycheck Trap",
+   "sub": "A practical 7-step plan",
+   "cta": "GET THE 7 STEPS"
+  },
+  "B": {
+   "hook": "Start With a $500 Buffer",
+   "sub": "Bill calendar, buffer and automatic saving",
+   "cta": "SEE THE PLAN"
+  },
+  "titleB": "How to Stop Living Paycheck to Paycheck: A Practical Plan"
+ },
+ "what-is-an-hsa": {
+  "board": "Saving Money Ideas",
+  "icon": "cross",
+  "A": {
+   "hook": "Could an HSA Lower Your Tax Bill?",
+   "sub": "Eligibility, limits and tax rules",
+   "cta": "SEE HSA RULES"
+  },
+  "B": {
+   "hook": "HSA 101: Who Qualifies and What You Can Save",
+   "sub": "2026 and 2027 contribution limits",
+   "cta": "READ THE GUIDE"
+  },
+  "titleB": "What Is an HSA? Eligibility, Limits and Tax Rules (2026-2027)"
+ },
+ "what-is-dollar-cost-averaging": {
+  "board": "Beginner Investing",
+  "icon": "calendar",
+  "A": {
+   "hook": "Invest a Fixed Amount Every Month: Does It Work?",
+   "sub": "Dollar-cost averaging explained",
+   "cta": "SEE HOW IT WORKS"
+  },
+  "B": {
+   "hook": "Dollar-Cost Averaging, Explained With Examples",
+   "sub": "How investing on a schedule works",
+   "cta": "READ THE GUIDE"
+  },
+  "titleB": "What Is Dollar-Cost Averaging? A Simple Guide for Beginners"
+ }
+}

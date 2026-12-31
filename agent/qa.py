@@ -73,6 +73,11 @@ for slug, a in sorted(arts.items()):
     if words < wf: sev(s, f"{words} words (< {wf}{' pillar' if pillar else ''})")
     elif words < ww: W(s, f"{words} words (< {ww} target)")
     # new standard: keyword, figures, FAQ, external links
+    try:
+        _hooks = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "content", "pin_hooks.json"), encoding="utf-8"))
+    except Exception:
+        _hooks = {}
+    if a["slug"] not in _hooks: W(s, "no entry in content/pin_hooks.json (Pinterest pin hooks)")
     kw = (a.get("keyword") or "").lower().strip()
     if not kw: sev(s, "missing 'keyword' field")
     else:

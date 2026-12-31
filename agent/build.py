@@ -4,7 +4,7 @@
 Reads agent/content/{articles,pages}/*.json and agent/assets/*, writes the site to public/.
 Run:  python3 agent/build.py
 """
-import os, re, sys, json, math, shutil, glob, hashlib, html as H, datetime
+import sys, os, re, json, math, shutil, glob, hashlib, html as H, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -263,31 +263,26 @@ def faq_html(a):
 
 
 def make_pin(a):
-    from PIL import Image, ImageDraw
+    """Pinterest pins (template v3): /pins/<slug>.jpg (variant A, dark) and /pins/<slug>-b.jpg (variant B, light).
+    Hooks come from agent/content/pin_hooks.json; without an entry a plain fallback hook (the title) is used."""
+    sys.path.insert(0, AG)
+    import pins as P
     os.makedirs(os.path.join(PUB, "pins"), exist_ok=True)
-    out = os.path.join(PUB, "pins", a["slug"] + ".jpg")
-    key = "pin:" + hashlib.md5((a["title"] + a["tag"]).encode()).hexdigest()
+    hooks = {}
+    hf = os.path.join(AG, "content", "pin_hooks.json")
+    if os.path.exists(hf):
+        hooks = json.load(open(hf, encoding="utf-8"))
+    h = hooks.get(a["slug"]) or {"icon": "chart", "A": {"hook": a["title"], "sub": a.get("keyword", ""), "cta": "READ THE GUIDE"},
+                                  "B": {"hook": a["title"], "sub": a.get("keyword", ""), "cta": "SEE THE GUIDE"}}
     cache_f = os.path.join(AG, "imgcache.json")
     cache = json.load(open(cache_f)) if os.path.exists(cache_f) else {}
-    if cache.get("pin-" + a["slug"]) == key and os.path.exists(out):
+    key = "pin3:" + P.TEMPLATE_VERSION + hashlib.md5(json.dumps([h, a["tag"]], sort_keys=True).encode()).hexdigest()
+    outs = {"A": os.path.join(PUB, "pins", a["slug"] + ".jpg"), "B": os.path.join(PUB, "pins", a["slug"] + "-b.jpg")}
+    if cache.get("pin-" + a["slug"]) == key and all(os.path.exists(o) for o in outs.values()) and os.path.exists(os.path.join(PUB, "pins", a["slug"] + "-a.jpg")):
         return
-    c1, c2 = PALETTE.get(a["tag"], PALETTE["Investing Basics"])
-    W, Hh = 1000, 1500
-    im = Image.new("RGB", (W, Hh), c1); d = ImageDraw.Draw(im)
-    for y in range(Hh):
-        t = y / Hh; d.line([(0, y), (W, y)], fill=tuple(int(c1[i] + (c2[i] - c1[i]) * t) for i in range(3)))
-    d.rounded_rectangle([60, 60, W - 60, Hh - 60], radius=36, outline=(255, 255, 255), width=4)
-    d.text((110, 130), a["tag"].upper(), font=font(40), fill=(253, 230, 138))
-    tf = font(92); lines = wrap_text(d, a["title"], tf, 780)
-    while len(lines) > 7:
-        tf = font(max(48, tf.size - 6)); lines = wrap_text(d, a["title"], tf, 780)
-    y = 250
-    for ln in lines:
-        d.text((110, y), ln, font=tf, fill="white"); y += int(tf.size * 1.25)
-    d.line([(110, Hh - 330), (420, Hh - 330)], fill=(245, 158, 11), width=10)
-    d.text((110, Hh - 280), "Read the full guide", font=font(48), fill=(209, 250, 229))
-    d.text((110, Hh - 200), "investsmartedge.com", font=font(44), fill=(255, 255, 255))
-    im.save(out, "JPEG", quality=84, optimize=True, progressive=True)
+    for v, out in outs.items():
+        P.render(v, h[v]["hook"], h[v]["sub"], h[v]["cta"], h.get("icon", "chart"), a["tag"], out)
+    shutil.copy(outs["A"], os.path.join(PUB, "pins", a["slug"] + "-a.jpg"))  # stable URL for CSV bulk uploads
     cache["pin-" + a["slug"]] = key
     json.dump(cache, open(cache_f, "w"), indent=1)
 

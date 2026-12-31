@@ -52,3 +52,10 @@ Publish thin or duplicate content, use stock claims you cannot verify, or push i
 
 ## Newsletter form
 `build.py` adds the Brevo subscription form (function `newsletter_form`) to the home page, every article and /free-checklist automatically. Never paste form HTML into article bodies. Use at most one form per page (qa.py enforces it). Do not change the form action URL.
+
+
+## Pinterest pins (template v3)
+- Every new article needs an entry in `agent/content/pin_hooks.json` (board, icon, hooks A/B with hook/sub/cta, titleB). QA warns if missing.
+- `build.py` renders `public/pins/<slug>.jpg` (and `-a.jpg`, `-b.jpg`) via `agent/pins.py`. Hooks: question/number/benefit, max ~8 words; CTA verb-first.
+- The owner uploads pins: run `python3 agent/pinterest_csv.py --start YYYY-MM-DD` for not-yet-exported articles and send the CSV (Pinterest -> Settings -> Bulk create Pins). Never automate posting.
+- Links carry utm_campaign=pin-a / pin-b; compare the variants in GA4 after 3-4 weeks and keep the winning style.
