@@ -1,21 +1,21 @@
 [
  {
   "type": "bar",
-  "title": "IRA contribution limits: 2025 vs 2026",
+  "title": "IRA contribution limits: 2026 vs 2027",
   "x": [
    "Contribution limit",
    "Catch-up (age 50+)"
   ],
   "series": [
    {
-    "name": "2025",
+    "name": "2026",
     "values": [
-     7000,
-     1000
+     7500,
+     1100
     ]
    },
    {
-    "name": "2026",
+    "name": "2027",
     "values": [
      7500,
      1100
@@ -23,12 +23,12 @@
    }
   ],
   "yfmt": "$",
-  "alt": "Bar chart comparing the IRS IRA contribution limit and age 50 catch-up amount for 2025 and 2026, which rise from $7,000 to $7,500 and from $1,000 to $1,100.",
-  "caption": "IRS limits as of December 2026; the limit is shared across all your IRAs. Source: IRS 2026 cost-of-living announcement."
+  "alt": "Bar chart comparing the IRS IRA contribution limit and age 50 catch-up amount for 2026 and 2027, both unchanged at $7,500 and $1,100.",
+  "caption": "IRS limits as of January 2027; the limit is shared across all your IRAs. Source: IRS 2027 cost-of-living announcement."
  },
  {
   "type": "bar",
-  "title": "2026 Roth IRA income phase-out ranges (MAGI)",
+  "title": "2027 Roth IRA income phase-out ranges (MAGI)",
   "x": [
    "Single / head of household",
    "Married filing jointly"
@@ -37,21 +37,21 @@
    {
     "name": "Phase-out begins",
     "values": [
-     153000,
-     242000
+     158000,
+     250000
     ]
    },
    {
     "name": "Phase-out ends",
     "values": [
-     168000,
-     252000
+     173000,
+     260000
     ]
    }
   ],
   "yfmt": "$",
-  "alt": "Bar chart of where the 2026 Roth IRA contribution phase-out begins and ends for single filers and for married couples filing jointly.",
-  "caption": "Direct Roth contributions are reduced inside the range and blocked above it. Source: IRS, as of December 2026."
+  "alt": "Bar chart of where the 2027 Roth IRA contribution phase-out begins and ends for single filers and for married couples filing jointly.",
+  "caption": "Direct Roth contributions are reduced inside the range and blocked above it. Source: IRS, as of January 2027."
  },
  {
   "type": "bar",
