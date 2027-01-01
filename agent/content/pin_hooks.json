@@ -298,5 +298,20 @@
    "cta": "READ THE GUIDE"
   },
   "titleB": "What Is Dollar-Cost Averaging? A Simple Guide for Beginners"
+ },
+ "how-to-build-credit-from-scratch": {
+  "board": "Debt Payoff Plans",
+  "icon": "gauge",
+  "A": {
+   "hook": "No Credit History? Start Building It Here",
+   "sub": "Build credit from scratch, step by step",
+   "cta": "READ THE GUIDE"
+  },
+  "B": {
+   "hook": "6 Ways to Build Credit From Zero",
+   "sub": "Secured cards, credit-builder loans and more",
+   "cta": "SEE THE STEPS"
+  },
+  "titleB": "How to Build Credit From Scratch: 6 Starter Options"
  }
 }

@@ -1,0 +1,88 @@
+[
+ {
+  "type": "bar",
+  "title": "Two factors make up about 65% of a FICO Score",
+  "x": [
+   "Payment history",
+   "Amounts owed",
+   "Everything else"
+  ],
+  "series": [
+   {
+    "name": "Approximate weight",
+    "values": [
+     35,
+     30,
+     35
+    ]
+   }
+  ],
+  "yfmt": "%",
+  "ylabel": "Share of score",
+  "alt": "Bar chart of approximate FICO Score weights: payment history 35 percent, amounts owed 30 percent, and all other factors combined 35 percent.",
+  "caption": "Approximate FICO weights as published by myFICO; 'everything else' is length of history, new credit and credit mix combined (100 minus 65). Not a forecast."
+ },
+ {
+  "type": "bar",
+  "title": "The 30% guideline in dollars, by credit limit",
+  "x": [
+   "$200 limit",
+   "$300 limit",
+   "$500 limit",
+   "$1,000 limit"
+  ],
+  "series": [
+   {
+    "name": "30% of limit",
+    "values": [
+     60,
+     90,
+     150,
+     300
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "ylabel": "Balance at 30% of limit",
+  "alt": "Bar chart showing 30 percent of a credit limit in dollars: $60 on a $200 limit, $90 on $300, $150 on $500 and $300 on $1,000.",
+  "caption": "Dollar value of the commonly cited 30% utilization guideline at different limits, calculated by our code. Illustration, not a forecast."
+ },
+ {
+  "type": "line",
+  "title": "Hypothetical $600 credit-builder loan over 12 months",
+  "x": [
+   "0",
+   "3",
+   "6",
+   "9",
+   "12"
+  ],
+  "series": [
+   {
+    "name": "Total you have paid ($52/month)",
+    "values": [
+     0,
+     156,
+     312,
+     468,
+     624
+    ]
+   },
+   {
+    "name": "Held for you in locked savings",
+    "values": [
+     0,
+     150,
+     300,
+     450,
+     600
+    ]
+   }
+  ],
+  "yfmt": "$",
+  "xlabel": "Months",
+  "ylabel": "Dollars",
+  "alt": "Line chart of a hypothetical $600 credit-builder loan over 12 months: cumulative payments rise to $624 while the amount held in locked savings reaches $600.",
+  "caption": "Hypothetical terms we assumed ($52 monthly payments, $24 total cost); real offers vary. Calculated by our code, not a forecast."
+ }
+]
